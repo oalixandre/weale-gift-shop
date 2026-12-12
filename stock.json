@@ -1,4 +1,43 @@
 ﻿{
+  "category_groups": [
+    {
+      "label": "Perfumes",
+      "icon": "spa",
+      "categories": [
+        "Perfumes Femininos",
+        "Pergumes Femininos",
+        "Colônias & Perfumes Femininos",
+        "Perfumes Masculinos",
+        "Colônias & Perfumes Masculinos",
+        "Body Splash",
+        "Body Splash & Spray"
+      ]
+    },
+    {
+      "label": "Corpo & Cabelo",
+      "icon": "self_improvement",
+      "categories": [
+        "Cuidados Pessoais",
+        "Cabelos",
+        "Cremes",
+        "Sabonetes",
+        "Óleo Corporal",
+        "REFIS"
+      ]
+    },
+    {
+      "label": "Presentes",
+      "icon": "redeem",
+      "categories": [
+        "Presentes & Kits",
+        "Kit Presente",
+        "Cestas",
+        "Lembrancinhas",
+        "Chocolates & Doces",
+        "Dia dos pais"
+      ]
+    }
+  ],
   "products": [
     {
       "id": 1,
@@ -943,7 +982,7 @@
     {
       "id": 91,
       "name": "Geléia Iluminadora Corporal Lily Glow 250g",
-      "label":"Pronta entrega",
+      "label": "Pronta entrega",
       "image": "product_91.jpeg",
       "price": 189.9,
       "stock": 2,
@@ -964,7 +1003,7 @@
     {
       "id": 93,
       "name": "Combo Eudora Instance Baunilha Intensa com Body Splash 200ml + Creme Hidratante 400ml",
-      "label":"Garanta antes que acabe 🏃‍♀️",
+      "label": "Garanta antes que acabe 🏃‍♀️",
       "image": "product_93.jpeg",
       "promo_price": 84.9,
       "price": 135.88,
@@ -1038,7 +1077,7 @@
       "stock": 0,
       "order": 33,
       "active": true,
-      "category": "Cestas" 
+      "category": "Cestas"
     },
     {
       "id": 100,
@@ -1789,7 +1828,7 @@
       "stock": 1,
       "order": 102,
       "active": false,
-      "category":"Cestas"
+      "category": "Cestas"
     },
     {
       "id": 172,
@@ -1831,7 +1870,7 @@
       "id": 175,
       "name": "Body Splash Desodorante Colônia Instance Baunilha Intensa 200ml",
       "image": "product_175.jpeg",
-      "price": 69.99, 
+      "price": 69.99,
       "stock": 1,
       "order": 106,
       "active": true,
@@ -1841,7 +1880,7 @@
       "id": 176,
       "name": "Body Splash Desodorante Colônia Cuide-se Bem Nuvem 200ml",
       "image": "product_176.jpeg",
-      "price": 92.9, 
+      "price": 92.9,
       "stock": 1,
       "order": 107,
       "active": true,
@@ -1852,7 +1891,7 @@
       "name": "Loção Hidratante Desodorante Corporal Cuide-se Bem Deleite 400ml",
       "label": "Pronta Entrega",
       "image": "product_177.jpeg",
-      "price": 74.9, 
+      "price": 74.9,
       "stock": 15,
       "order": 108,
       "active": true,
@@ -1862,7 +1901,7 @@
       "id": 178,
       "name": "Loção Hidratante Desodorante Corporal Boticário Cuide-se Bem Nuvem 400ml",
       "image": "product_178.jpeg",
-      "price": 74.9, 
+      "price": 74.9,
       "stock": 3,
       "order": 109,
       "active": true,
@@ -2056,7 +2095,10 @@
       "stock": 21,
       "order": 126,
       "active": true,
-      "category": ["Sabonetes", "Lembrancinhas"]
+      "category": [
+        "Sabonetes",
+        "Lembrancinhas"
+      ]
     },
     {
       "id": 197,
@@ -2170,7 +2212,7 @@
       "active": true,
       "category": "Kit Presente"
     },
-     {
+    {
       "id": 207,
       "name": "Natura Luna Radiante",
       "image": "product_207.jpeg",
@@ -2179,7 +2221,7 @@
       "stock": 1,
       "order": 137,
       "active": true,
-      "category": "Pergumes Femininos"
+      "category": "Perfumes Femininos"
     },
     {
       "id": 208,
@@ -2218,7 +2260,7 @@
       "id": 211,
       "name": "Natura Óleo Desodorante Corporal Amêndoas e Canela",
       "image": "product_211.jpeg",
-      "price": 116.90,
+      "price": 116.9,
       "promo_price": 69.9,
       "stock": 1,
       "order": 137,
@@ -2229,7 +2271,7 @@
       "id": 212,
       "name": "Natura Óleo Desodorante Corporal Rosas e Amêndoas",
       "image": "product_212.jpeg",
-      "price": 116.90,
+      "price": 116.9,
       "promo_price": 69.9,
       "stock": 1,
       "order": 137,
@@ -2257,6 +2299,248 @@
       "order": 137,
       "active": true,
       "category": "Kit Presente"
+    },
+    {
+      "id": 215,
+      "name": "Kit com 6 pulseiras de Neon que brilham no escuro",
+      "image": "product_215.jpeg",
+      "price": 9.9,
+      "stock": 1,
+      "order": 137,
+      "active": true,
+      "category": "Acessórios de corrida"
+    },
+    {
+      "id": 216,
+      "name": "The Blend Splash Deo Colônia Masculina 200ml o Boticário",
+      "image": "product_216.jpeg",
+      "price": 129.9,
+      "stock": 1,
+      "order": 137,
+      "active": true,
+      "category": "Dia dos pais"
+    },
+    {
+      "id": 217,
+      "name": "Combo Instance Baunilha Intensa",
+      "description": "Creme Hidratante 400ml + Refil 350ml",
+      "image": "product_217.jpeg",
+      "price": 107.4,
+      "stock": 1,
+      "order": 137,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 218,
+      "name": "O Boticário Clash Desodorante Masculino Colônia 100ml",
+      "image": "product_218.jpeg",
+      "price": 179.9,
+      "promo_price": 129.9,
+      "stock": 1,
+      "order": 137,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 219,
+      "name": "Eudora Masculino Club6 Exclusive",
+      "image": "product_219.jpeg",
+      "price": 159.9,
+      "stock": 1,
+      "order": 137,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 220,
+      "name": "Egeo Original Masculino",
+      "image": "product_220.jpeg",
+      "price": 164.9,
+      "stock": 1,
+      "order": 137,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 221,
+      "name": "O Boticário Malbec Tradicional",
+      "description": "Desodorante Masculino Colônia 100ml",
+      "image": "product_221.jpeg",
+      "price": 219.9,
+      "promo_price": 199.9,
+      "stock": 1,
+      "order": 138,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 222,
+      "name": "O Boticátrio Masculino Uomini Spiri",
+      "category": "Perfumes Masculinos",
+      "image": "product_222.jpeg",
+      "price": 209.9,
+      "stock": 1,
+      "order": 139,
+      "active": true
+    },
+    {
+      "id": 223,
+      "name": "Club 6 Voyage Desodorante Colônia Masculino 95ml",
+      "image": "product_223.jpeg",
+      "price": 154.9,
+      "stock": 1,
+      "order": 140,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 224,
+      "name": "Uomini Black Desodorante Colônia Masculino 100ml",
+      "image": "product_224.jpeg",
+      "price": 209.9,
+      "stock": 1,
+      "order": 141,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 225,
+      "name": "Boticollection Connexion Desodorante Colônia Masculino 100m",
+      "image": "product_225.jpeg",
+      "price": 179.9,
+      "stock": 1,
+      "order": 142,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 226,
+      "name": "Egeo Spicy Vibe Desodorante Colônia 90ml",
+      "image": "product_226.jpeg",
+      "price": 164.9,
+      "stock": 1,
+      "order": 143,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 227,
+      "name": "Malbec Pure Gold Desodorante Colônia 100ml",
+      "description": "Composição luxuosa somada ao calor do âmbar e à potência das madeiras, entrega uma fragrância que desperta desejo em até 5 segundos por meio da exclusiva tecnologia Goldsense.",
+      "image": "product_227.jpeg",
+      "price": 259.9,
+      "stock": 1,
+      "order": 144,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 228,
+      "name": "Quasar Rush Desodorante Colônia Masculina100ml",
+      "image": "product_228.jpeg",
+      "price": 189.9,
+      "stock": 1,
+      "order": 145,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 229,
+      "name": "Quasar Blue Desodorante Colônia Masculina 100ml",
+      "image": "product_229.jpeg",
+      "price": 189.9,
+      "stock": 1,
+      "order": 146,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 230,
+      "name": "Zaad Expedition Eau De Parfum Masculino 95ml",
+      "image": "product_230.jpeg",
+      "price": 349.9,
+      "stock": 1,
+      "order": 147,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 231,
+      "name": "Eudora H Refresh Desodorante Colônia 100ml",
+      "description": "Fragrância Masculina com fundo Amadeirado de Cedro e Âmbar",
+      "image": "product_231.jpeg",
+      "price": 124.9,
+      "promo_price": 99.9,
+      "stock": 1,
+      "order": 148,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 232,
+      "name": "Desodorante Colônia Masculina Club6 Fever 95ml",
+      "image": "product_232.jpeg",
+      "price": 154.9,
+      "promo_price": 129.9,
+      "stock": 1,
+      "order": 149,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 233,
+      "name": "Pulse Boost Desodorante Colônia 100m",
+      "description": "Masculino  Amadeirado Fresco",
+      "image": "product_233.jpeg",
+      "price": 94.99,
+      "stock": 1,
+      "order": 150,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 234,
+      "name": "Eudora Pulse Power Desodorante Colônia Masculina 100ml",
+      "image": "product_234.jpeg",
+      "price": 94.99,
+      "stock": 1,
+      "order": 151,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 235,
+      "name": "Eudora Pulse Desodorante Colônia Masculina  100ml",
+      "image": "product_235.jpeg",
+      "price": 94.9,
+      "stock": 1,
+      "order": 152,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 236,
+      "name": "Desodorante Colônia Masculina Kaiak Pulso  Aromático Verde Ambarado",
+      "description": "De: R$ 189,90 por apenas R$ 151,90 1 unidade ou levando 2 unidades cada uma sai por apenas R$ 113,90",
+      "image": "product_236.jpeg",
+      "price": 189.9,
+      "promo_price": 113.9,
+      "stock": 2,
+      "order": 153,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 237,
+      "name": "Deo Colônia Masculino Natura Homem Aromáticos 100 ml",
+      "image": "product_237.jpeg",
+      "price": 214.9,
+      "promo_price": 148.28,
+      "stock": 1,
+      "order": 154,
+      "active": true,
+      "category": "Perfumes Masculinos"
     }
   ]
-} 
+}
