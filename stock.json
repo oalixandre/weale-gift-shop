@@ -435,7 +435,7 @@
       "description": "Contém:\n\n* Body splash desodorante colônia ameixa e flor de baunilha 60 ml\n* Creme desodorante nutritivo para o corpo ameixa e flor de baunilha 80 ml\n* Creme nutritivo para as mãos ameixa e flor de baunilha 50 ml\n\nTudo isso na caixa presenteável!",
       "image": "product_86.jpeg",
       "price": 107.9,
-      "stock": 5,
+      "stock": 3,
       "order": 25,
       "active": true,
       "category": "Kit Presente"
@@ -930,17 +930,6 @@
       "category": "Kit Presente"
     },
     {
-      "id": 160,
-      "name": "Presente Natura Ekos Castanha",
-      "description": "Contém:\n\n* Sabonete Em Barra Cremoso 100g\n* Polpa Hidratante Para as Mãos 40g\n* Embalagem especial Parabéns",
-      "image": "product_160.jpeg",
-      "price": 49.99,
-      "stock": 3,
-      "order": 91,
-      "active": true,
-      "category": "Kit Presente"
-    },
-    {
       "id": 162,
       "name": "Kit Natura Sève Amêndoas Cereja\nÓleo 200ml + Sabonete em barra Perfumado 90g",
       "image": "product_162.jpeg",
@@ -1249,7 +1238,7 @@
       "promo_price": 139.9,
       "stock": 4,
       "order": 127,
-      "active": true,
+      "active": false,
       "category": "Kit Presente"
     },
     {
@@ -1300,8 +1289,8 @@
       "id": 205,
       "name": "Kit Presente Malbec Body Spray",
       "image": "product_205.jpeg",
-      "price": 79.9,
-      "stock": 4,
+      "price": 99.99,
+      "stock": 1,
       "order": 135,
       "active": true,
       "category": "Kit Presente"
@@ -1363,17 +1352,6 @@
       "category": "Óleo Corporal"
     },
     {
-      "id": 213,
-      "name": "Presente natura mamãe e bebê flor de laranjeira",
-      "image": "product_213.jpeg",
-      "price": 141.7,
-      "promo_price": 94.9,
-      "stock": 1,
-      "order": 137,
-      "active": true,
-      "category": "Kit Presente"
-    },
-    {
       "id": 214,
       "name": "Presente Natura tododia macadâmia",
       "image": "product_214.jpeg",
@@ -1381,7 +1359,7 @@
       "promo_price": 89.9,
       "stock": 1,
       "order": 137,
-      "active": true,
+      "active": false,
       "category": "Kit Presente"
     },
     {
