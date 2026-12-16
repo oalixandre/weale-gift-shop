@@ -109,7 +109,7 @@
       "stock": 1,
       "order": null,
       "active": true,
-      "category": "Colônias & Perfumes Femininos"
+      "category": "Perfumes Femininos"
     },
     {
       "id": 32,
@@ -140,7 +140,7 @@
       "stock": 1,
       "order": null,
       "active": true,
-      "category": "Colônias & Perfumes Femininos"
+      "category": "Perfumes Femininos"
     },
     {
       "id": 40,
@@ -160,7 +160,7 @@
       "stock": 1,
       "order": null,
       "active": true,
-      "category": "Outros"
+      "category": "Perfumes Femininos"
     },
     {
       "id": 42,
@@ -191,7 +191,7 @@
       "stock": 1,
       "order": null,
       "active": true,
-      "category": "Colônias & Perfumes Femininos"
+      "category": "Perfumes Femininos"
     },
     {
       "id": 51,
@@ -361,7 +361,7 @@
       "description": "Perfeito para qualquer ocasião",
       "image": "product_81.jpeg",
       "price": 149.9,
-      "stock": 1,
+      "stock": 4,
       "order": 21,
       "active": true,
       "category": "Cremes"
@@ -375,7 +375,7 @@
       "stock": 1,
       "order": 22,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 83,
@@ -396,13 +396,13 @@
       "stock": 1,
       "order": 24,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 85,
       "name": "Presente Natura Tododia Flor de Pera e Melissa",
       "image": "product_85.png",
-      "category": "Kit Presente",
+      "category": "Presentes & Kits",
       "price": 129.9,
       "stock": 1,
       "order": 25,
@@ -417,7 +417,7 @@
       "stock": 3,
       "order": 25,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 87,
@@ -425,9 +425,9 @@
       "description": "1 Creme desodorante Hidratante para o Corpo 250ml\nExclusivo\n1 Sabonete em barra 100g Exclusivo\n\n1 Envelope para Presente 🎁",
       "image": "product_87.png",
       "label": "Pronta entrega",
-      "category": "Kit Presente",
+      "category": "Presentes & Kits",
       "price": 89.9,
-      "stock": 1,
+      "stock": 2,
       "order": 26,
       "active": true
     },
@@ -450,7 +450,7 @@
       "stock": 1,
       "order": 31,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 93,
@@ -462,7 +462,7 @@
       "stock": 1,
       "order": 31,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 97,
@@ -470,11 +470,11 @@
       "description": "Contém:\n\nCreme 400ml com sabonete em barra 90g e toalha de mão\n\nNa caixa presenteável. \nLindo para qualquer ocasião !",
       "label": "Me chame para reservar o seu!",
       "image": "product_97.jpeg",
-      "price": 89.9,
+      "price": 99.99,
       "stock": 1,
       "order": 31,
       "active": false,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 102,
@@ -538,7 +538,7 @@
       "stock": 1,
       "order": 39,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 109,
@@ -936,7 +936,7 @@
       "stock": 1,
       "order": 97,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Sabonetes"
     },
     {
       "id": 167,
@@ -956,7 +956,7 @@
       "stock": 1,
       "order": 99,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Sabonetes"
     },
     {
       "id": 169,
@@ -1235,16 +1235,6 @@
       "category": "Cestas"
     },
     {
-      "id": 205,
-      "name": "Kit Presente Malbec Body Spray",
-      "image": "product_205.jpeg",
-      "price": 99.99,
-      "stock": 1,
-      "order": 135,
-      "active": true,
-      "category": "Kit Presente"
-    },
-    {
       "id": 206,
       "name": "Presente Café Multi Coffee",
       "description": "Contém:\n\nPaleta de Sombras\nEsmalte Latte\n1 Sacola de Presente Exclusiva",
@@ -1254,7 +1244,7 @@
       "stock": 1,
       "order": 136,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 208,
@@ -1579,7 +1569,7 @@
       "stock": 1,
       "order": 160,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 244,
@@ -1591,7 +1581,7 @@
       "stock": 1,
       "order": 161,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 245,
@@ -1626,7 +1616,7 @@
       "stock": 1,
       "order": 164,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 248,
@@ -2467,7 +2457,7 @@
       "stock": 5,
       "order": 241,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 325,
@@ -2692,7 +2682,7 @@
       "stock": 2,
       "order": 262,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 346,
