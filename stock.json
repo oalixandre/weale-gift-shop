@@ -60,37 +60,6 @@
       "category": "Presentes & Kits"
     },
     {
-      "id": 3,
-      "name": "Kit Flor de Pêra e Melissa",
-      "image": "product_3.jpg",
-      "price": 39.9,
-      "stock": 0,
-      "order": null,
-      "active": false,
-      "category": "Outros"
-    },
-    {
-      "id": 4,
-      "name": "Kit Presente Instance Karité",
-      "description": "Contém:\n* 1 Creme Hidratante Desodorante Corporal 75ml\n* 1 caixa de sabonete Sabonete em Barra com 4 unidades de 80g",
-      "image": "product_4a.jpg",
-      "price": 59.99,
-      "stock": 17,
-      "order": null,
-      "active": false,
-      "category": "Cuidados Pessoais"
-    },
-    {
-      "id": 5,
-      "name": "Kit Eudora Frutas Vermelhas: Spray Corporal 75ml + Sabonete em Barra 80g (4 unidades)",
-      "image": "product_5.jpg",
-      "price": 59.9,
-      "stock": 7,
-      "order": null,
-      "active": false,
-      "category": "Presentes & Kits"
-    },
-    {
       "id": 6,
       "name": "Presente Natura tododia macadâmia",
       "image": "product_6.jpg",
@@ -101,56 +70,12 @@
       "category": "Outros"
     },
     {
-      "id": 7,
-      "name": "Linda Cesta de Café da Manhã Especial Dia das Mães",
-      "description": "Contém:\n* 1 Pote de Mantimento com tampa (Personalizado Mãe para armazenar açúcar, café, farinha, etc) 2L\n* ⁠1 Bebida fria ( Suco Maguary sabor maracujá) 150ml\n*⁠1 sachê para preparo de Bebida quente ☕ ( Capuccino sabor chocolate 3 corações ) 20g\n* ⁠1 Bolinho de doce ( Bauducco sabor laranja 🍊) 40g\n* ⁠1 pacote de biscoito salgado  ( Cream Cracker Le Petit ) 9g\n* ⁠1 pacote de biscoito doce ( Maizena Le Petit ) 9g\n* ⁠1 Torrada Levemente Salgada ( Le Petit) 15g\n* ⁠1 Margarina cremosa com sal (Leco 65% de gordura) 10g\n* ⁠1 Geleia de morango 47kcal ( Bom Sabor) 15g\n* ⁠1 Geleia de Goiaba 44kcal ( Bom Sabor) 15g\n* ⁠1 Bombom Lacta Ouro Branco 20g\n* ⁠1 Bombom Lacta Sonho de Valsa 20g",
-      "image": "product_7.jpg",
-      "price": 69.99,
-      "stock": 8,
-      "order": 3,
-      "active": false,
-      "category": "Presentes & Kits"
-    },
-    {
-      "id": 9,
-      "name": "Kit O Boticário Nativa Spa Ameixa Dourada.",
-      "description": "Contém:\n* 1 Loção Desodorante Hidratante Corporal200ml\n* ⁠1 Colônia Body Splash 60ml\n* ⁠1 gel creme para as mãos 30g\n\nTudo isso dentro desta linda caixa presenteável",
-      "image": "product_9.jpg",
-      "price": 119.99,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Presentes & Kits"
-    },
-    {
-      "id": 10,
-      "name": "Kit O Boticário Nativa Spa Ameixa",
-      "description": "Contém:\n* 1 Loção Nutritiva Desodorante Hidratante Corporal 200ml\n* ⁠1 Body Splash Desodorante Colônia 200ml\n* ⁠1 Creme Hidratante para as mãos",
-      "image": "product_10.jpg",
-      "price": 159.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Presentes & Kits"
-    },
-    {
       "id": 11,
       "name": "Kit Natura Todo dia Cereja e Avelã",
       "description": "Contém:\nCreme 400ml com sabonete em barra 90g e toalha de mão\n\nNa caixa presenteável.\nLindo para qualquer ocasião!",
       "image": "product_11.jpg",
       "price": 79.9,
       "stock": 4,
-      "order": null,
-      "active": false,
-      "category": "Presentes & Kits"
-    },
-    {
-      "id": 12,
-      "name": "Kit O Boticário Cuide-se Bem Deleite",
-      "description": "Contém:\nCreme Desodorante Hidratante 400ml, Sabonete 80g e toalha de mão.\n\nNa caixa Presenteável 🎁\n\nDelicado e cheio de detalhes, perfeito para qualquer ocasião!",
-      "image": "product_12.jpg",
-      "price": 119.9,
-      "stock": 2,
       "order": null,
       "active": false,
       "category": "Presentes & Kits"
@@ -167,121 +92,6 @@
       "category": "Presentes & Kits"
     },
     {
-      "id": 14,
-      "name": "Kit O Boticário Nativa Spa Cereja Rouge 🍒",
-      "description": "Contém:\nLoção Aveludada Desodorante Corporal 400ml, sabonete Cecita 80g e toalha de mão.\n\nLindo e delicado para aquela pessoa especial.\n\nSurpreenda quem você Ama 🥰",
-      "image": "product_14.jpg",
-      "price": 119.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Presentes & Kits"
-    },
-    {
-      "id": 15,
-      "name": "Cestas de Café da Manhã na Caneca ☕ Especial dia das Mães",
-      "description": "Contém:\n* 1 Caneca de Plástico  (Personalizada com Frases em homenagem às mães) 430ml\n* ⁠1 sachê para preparo de Bebida quente ☕ ( Capuccino sabor chocolate 3 corações ) 20g\n* ⁠1 pacote de biscoito salgado  ( Cream Cracker Le Petit ) 9g\n* ⁠⁠1 pacote de biscoito doce ( Maizena Le Petit ) 9g\n* ⁠1 Torrada Levemente Salgada ( Le Petit) 15g\n* ⁠⁠1 Margarina cremosa com sal (Leco 65% de gordura) 10g\n* ⁠ ⁠1 Bombom Lacta Sonho de Valsa 20g\n\n Lindas cores ❤💙💖\nReserve já a a sua!!!\nEdição Limitada",
-      "image": "product_15.jpg",
-      "price": 39.99,
-      "stock": 20,
-      "order": 6,
-      "active": false,
-      "category": "Presentes & Kits"
-    },
-    {
-      "id": 16,
-      "name": "Presente Natura Tododia Romã e Flor de Amora",
-      "description": "Contém:\n* 1 Sabonete em Barra Puro Vegetal 90g\n* 1 Creme para as mãos 50ml",
-      "image": "product_16.jpg",
-      "price": 39.9,
-      "stock": 2,
-      "order": null,
-      "active": false,
-      "category": "Cuidados Pessoais"
-    },
-    {
-      "id": 17,
-      "name": "Presente Natura Tododia Amora Vermelha e Jabuticaba",
-      "description": "Contém:\n* 1 Sabonete em Barra Puro Vegetal 90g\n* 1 Creme para o corpo 80ml",
-      "image": "product_17.jpg",
-      "price": 39.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Cuidados Pessoais"
-    },
-    {
-      "id": 18,
-      "name": "Caixa de Sabonete Em Barra Perfumado Lily",
-      "description": "Contém 2 unidades de 90g cada",
-      "image": "product_18.jpg",
-      "price": 49.99,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Cuidados Pessoais"
-    },
-    {
-      "id": 19,
-      "name": "Shampoo Siàge Nutri Rosé 250ml",
-      "image": "product_19.jpg",
-      "price": 47.99,
-      "stock": 12,
-      "order": null,
-      "active": false,
-      "category": "Cabelos"
-    },
-    {
-      "id": 20,
-      "name": "Condicionador Siàge Nutri Rosé 200ml",
-      "image": "product_20.jpg",
-      "price": 49.99,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Cabelos"
-    },
-    {
-      "id": 21,
-      "name": "Condicionador Siàge Nutri Rosé 400ml",
-      "image": "product_21.jpg",
-      "price": 69.99,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Cabelos"
-    },
-    {
-      "id": 22,
-      "name": "Máscara Repositora Siàge Expert Regeneração Pós Química 250g",
-      "image": "product_22.jpg",
-      "price": 69.99,
-      "stock": 0,
-      "order": null,
-      "active": false,
-      "category": "Cabelos"
-    },
-    {
-      "id": 23,
-      "name": "Shampoo Siàge Expert Regeneração Pós Química 250ml",
-      "image": "product_23.jpg",
-      "price": 47.99,
-      "stock": 0,
-      "order": null,
-      "active": false,
-      "category": "Cabelos"
-    },
-    {
-      "id": 24,
-      "name": "Condicionador Siàge Expert Regeneração Pós Química 200ml",
-      "image": "product_24.jpg",
-      "price": 49.99,
-      "stock": 0,
-      "order": null,
-      "active": false,
-      "category": "Cabelos"
-    },
-    {
       "id": 25,
       "name": "Condicionador Siàge Acelera O Crescimento 200ml",
       "image": "product_25.jpg",
@@ -292,66 +102,14 @@
       "category": "Cabelos"
     },
     {
-      "id": 26,
-      "name": "Lyra Desodorante Colônia 75ml",
-      "image": "product_26.jpg",
-      "price": 154.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
-    },
-    {
       "id": 27,
       "name": "Velvet Inspire Desodorante Colônia 100ml",
       "image": "product_27.jpg",
-      "price": 114.9,
+      "price": 129.9,
       "stock": 1,
       "order": null,
-      "active": false,
+      "active": true,
       "category": "Colônias & Perfumes Femininos"
-    },
-    {
-      "id": 28,
-      "name": "Condicionador Pós-Química Match SOS Cauterização 250ml",
-      "label": "Com 30% de desconto",
-      "image": "product_28.jpg",
-      "price": 49.9,
-      "promo_price": 34.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Cabelos"
-    },
-    {
-      "id": 29,
-      "name": "Shampoo Cuide-Se Bem Feira Abacaxi 230ml",
-      "image": "product_29.jpg",
-      "price": 24.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Cabelos"
-    },
-    {
-      "id": 30,
-      "name": "Body Splash Desodorante Colônia Cuide-se Bem Feira Maracujá 200ml",
-      "image": "product_30.jpg",
-      "price": 84.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Body Splash & Spray"
-    },
-    {
-      "id": 31,
-      "name": "Body Splash Desodorante Colônia Cuide-se Bem Nivem de Alegria 200ml",
-      "image": "product_31.jpg",
-      "price": 84.9,
-      "stock": 2,
-      "order": null,
-      "active": false,
-      "category": "Body Splash & Spray"
     },
     {
       "id": 32,
@@ -362,56 +120,6 @@
       "order": null,
       "active": false,
       "category": "Body Splash & Spray"
-    },
-    {
-      "id": 33,
-      "name": "L’eau de Lily Blanche Desodorante Colônia 75ml",
-      "image": "product_33.jpg",
-      "price": 209.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
-    },
-    {
-      "id": 34,
-      "name": "Accordes Harmonia Desodorante Colônia 80ml",
-      "image": "product_34.jpg",
-      "price": 224.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
-    },
-    {
-      "id": 35,
-      "name": "Linda Irresistível Desodorante Colônia 100ml",
-      "image": "product_35.jpg",
-      "price": 189.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
-    },
-    {
-      "id": 36,
-      "name": "Floratta Red Desodorante Colônia 75ml",
-      "image": "product_35.jpg",
-      "price": 149.9,
-      "stock": 2,
-      "order": null,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
-    },
-    {
-      "id": 37,
-      "name": "Floratta Simple Love Desodorante Colônia 75ml",
-      "image": "product_37.jpg",
-      "price": 149.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
     },
     {
       "id": 38,
@@ -428,10 +136,10 @@
       "id": 39,
       "name": "Her Code Eau De Parfum 50ml",
       "image": "product_39.jpg",
-      "price": 239.9,
+      "price": 254.9,
       "stock": 1,
       "order": null,
-      "active": false,
+      "active": true,
       "category": "Colônias & Perfumes Femininos"
     },
     {
@@ -476,16 +184,6 @@
       "category": "Outros"
     },
     {
-      "id": 44,
-      "name": "Perfume Tarot Natura 100ml",
-      "image": "product_44.jpg",
-      "price": 359.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
-    },
-    {
       "id": 45,
       "name": "Desodorante Perfume Ilía Feminino 50 ml",
       "image": "product_45.jpg",
@@ -507,44 +205,14 @@
       "category": "Outros"
     },
     {
-      "id": 47,
-      "name": "Desodorante Colônia Luna Feminino 75 ml",
-      "image": "product_47.jpg",
-      "price": 181.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
-    },
-    {
       "id": 48,
       "name": "Ekos Frescor Tukumã Desodorante Colônia 150 ml",
       "image": "product_48.jpg",
       "price": 79.9,
       "stock": 1,
       "order": null,
-      "active": false,
+      "active": true,
       "category": "Colônias & Perfumes Femininos"
-    },
-    {
-      "id": 49,
-      "name": "Body Splash Desodorante Colônia Tododia Tâmara e Canela Feminino 200 ml",
-      "image": "product_49.jpg",
-      "price": 79.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Body Splash & Spray"
-    },
-    {
-      "id": 50,
-      "name": "Body Splash Tododia Tâmara e Canela 200 ml",
-      "image": "product_50.jpg",
-      "price": 79.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Body Splash & Spray"
     },
     {
       "id": 51,
@@ -571,11 +239,11 @@
       "id": 53,
       "name": "Creme Hidratante Desodorante Corporal Instance Baunilha 400ml",
       "image": "product_53.jpg",
-      "price": 54.99,
+      "price": 59.99,
       "stock": 1,
       "order": null,
-      "active": false,
-      "category": "Cuidados Pessoais"
+      "active": true,
+      "category": "Cremes"
     },
     {
       "id": 54,
@@ -609,16 +277,6 @@
       "category": "Outros"
     },
     {
-      "id": 57,
-      "name": "Creme de Banho Acetinado Lily 250ml",
-      "image": "product_57.jpg",
-      "price": 89.9,
-      "stock": 1,
-      "order": null,
-      "active": false,
-      "category": "Cuidados Pessoais"
-    },
-    {
       "id": 58,
       "name": "Cestas de Café da Manhã na Caneca ☕️\n Especial Dia dos Pais 🥸",
       "description": "Contém:\n* 1 Caneca de Plástico  (Personalizada com a Frase “ Feliz dia dos Pais ”) 430ml\n* ⁠1 sachê para preparo de Bebida quente ☕️ ( Capuccino sabor chocolate 3 corações ) 20g \n* ⁠1 pacote de biscoito salgado  ( Cream Cracker Le Petit ) 9g \n* ⁠⁠1 pacote de biscoito doce ( Maizena Le Petit ) 9g \n* ⁠1 Torrada Levemente Salgada ( Le Petit) 15g \n* ⁠⁠1 Margarina cremosa com sal (Leco 65% de gordura) 10g\n* ⁠ ⁠1 Bombom Lacta Ouro Branco 20g\n\nReserve já a a sua!!!",
@@ -631,38 +289,6 @@
       "category": "Presentes & Kits"
     },
     {
-      "id": 59,
-      "name": "Kit Boticário Malbec Pure Gold",
-      "description": "Contém:\nCreme 200g pré e pós barba com sabonete em barra 90g e toalha de mão\n\nNa caixa presenteável.\n\nLindo para qualquer ocasião !\n\nMe chame para reservar o seu!",
-      "image": "product_59.jpg",
-      "price": 104.9,
-      "stock": 6,
-      "order": 2,
-      "active": false,
-      "category": "Presentes & Kits"
-    },
-    {
-      "id": 60,
-      "name": "Presente Avon Musk Marine Body Splash 150ml",
-      "image": "product_60.jpg",
-      "price": 39.99,
-      "stock": 3,
-      "order": 3,
-      "active": false,
-      "category": "Body Splash & Spray"
-    },
-    {
-      "id": 61,
-      "name": "Kit Boticário Malbec Tradicional",
-      "description": "Contém:\nAntitranspirante Aerossol Jato Seco 125ml com sabonete em barra 90g e toalha de mão\n\nNa caixa presenteável.\n\nMe chame para reservar o seu!",
-      "image": "product_61.jpg",
-      "price": 79.99,
-      "stock": 6,
-      "order": 4,
-      "active": false,
-      "category": "Presentes & Kits"
-    },
-    {
       "id": 62,
       "name": "Kit O Boticário",
       "description": "Body Spray Egeo Blue Desodorante 100ml com toalha de mão fechado em caixa presenteável\n\nSeu pai merece esse mimo!",
@@ -670,17 +296,6 @@
       "price": 69.99,
       "stock": 1,
       "order": 5,
-      "active": false,
-      "category": "Presentes & Kits"
-    },
-    {
-      "id": 63,
-      "name": "Kit O Boticário Malbec",
-      "description": "Contém:\n* Antitranspirante Roll-on 55ml\n* ⁠Sabonete 80g",
-      "image": "product_63.jpg",
-      "price": 59.99,
-      "stock": 1,
-      "order": 6,
       "active": false,
       "category": "Presentes & Kits"
     },
@@ -698,41 +313,6 @@
       "order": 7,
       "active": false,
       "category": "Presentes & Kits"
-    },
-    {
-      "id": 65,
-      "name": "Malbec Pure Gold Desodorante Colônia 100ml",
-      "description": "Composição luxuosa somada ao calor do âmbar e à potência das madeiras, entrega uma fragrância que desperta desejo em até 5 segundos por meio da exclusiva tecnologia Goldsense.\n\nIrresistível!!",
-      "image": "product_65.jpg",
-      "images": [
-        "product_65.jpg",
-        "product_65a.jpg"
-      ],
-      "price": 204.9,
-      "stock": 7,
-      "order": 8,
-      "active": false,
-      "category": "Colônias & Perfumes Masculinos"
-    },
-    {
-      "id": 66,
-      "name": "O Boticário Malbec Desodorante Masculino Colônia 100ml",
-      "image": "product_66.jpg",
-      "price": 209.9,
-      "stock": 1,
-      "order": 9,
-      "active": false,
-      "category": "Colônias & Perfumes Masculinos"
-    },
-    {
-      "id": 67,
-      "name": "Boticollection Connexion Desodorante Colônia 100ml",
-      "image": "product_67.jpg",
-      "price": 164.9,
-      "stock": 1,
-      "order": 10,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
     },
     {
       "id": 68,
@@ -755,43 +335,13 @@
       "category": "Colônias & Perfumes Masculinos"
     },
     {
-      "id": 70,
-      "name": "Uomini Black Desodorante Colônia 100ml",
-      "image": "product_70.jpg",
-      "price": 189.9,
-      "stock": 2,
-      "order": 12,
-      "active": false,
-      "category": "Colônias & Perfumes Masculinos"
-    },
-    {
-      "id": 71,
-      "name": "Uomini Spirit Desodorante Colônia 100ml",
-      "image": "product_71.jpg",
-      "price": 189.9,
-      "stock": 1,
-      "order": 13,
-      "active": false,
-      "category": "Colônias & Perfumes Masculinos"
-    },
-    {
       "id": 72,
       "name": "Egeo Bomb Black Desodorante Colônia 90ml",
       "image": "product_72.jpg",
-      "price": 154.9,
+      "price": 156.9,
       "stock": 1,
       "order": 14,
-      "active": false,
-      "category": "Colônias & Perfumes Masculinos"
-    },
-    {
-      "id": 73,
-      "name": "Egeo Spicy Vibe Desodorante Colônia 90ml",
-      "image": "product_73.jpg",
-      "price": 154.9,
-      "stock": 1,
-      "order": 15,
-      "active": false,
+      "active": true,
       "category": "Colônias & Perfumes Masculinos"
     },
     {
@@ -803,48 +353,6 @@
       "order": 16,
       "active": false,
       "category": "Colônias & Perfumes Femininos"
-    },
-    {
-      "id": 75,
-      "name": "Eudora H Refresh Desodorante Colônia 100ml",
-      "image": "product_75.jpg",
-      "price": 109.9,
-      "stock": 1,
-      "order": 17,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
-    },
-    {
-      "id": 76,
-      "name": "Pulse Boost Desodorante Colônia 100ml",
-      "image": "product_76.jpg",
-      "price": 84.9,
-      "stock": 3,
-      "order": 18,
-      "active": false,
-      "category": "Colônias & Perfumes Femininos"
-    },
-    {
-      "id": 77,
-      "name": "Natura Homem 100 ml",
-      "label": "Com R$ 70,00 de desconto",
-      "image": "product_77.jpg",
-      "price": 199.9,
-      "promo_price": 129.99,
-      "stock": 2,
-      "order": 19,
-      "active": false,
-      "category": "Outros"
-    },
-    {
-      "id": 78,
-      "name": "Kaiak O2 Masculino 100 ml",
-      "image": "product_78.jpg",
-      "price": 185.9,
-      "stock": 1,
-      "order": 20,
-      "active": false,
-      "category": "Outros"
     },
     {
       "id": 79,
@@ -884,7 +392,7 @@
       "name": "Kit Presente Lily (3 itens)",
       "description": "Contém\n01 Lily Eau de Parfum 10ml\n01 Creme Acetinado Hidratante Desodorante Corporal Lily 75g\n01 Creme Hidratante Desodorante para Mãos Acetinado Lily 30g",
       "image": "product_82.jpeg",
-      "price": 169.9,
+      "price": 174.9,
       "stock": 1,
       "order": 22,
       "active": true,
@@ -894,7 +402,7 @@
       "id": 83,
       "name": "Splash Desodorante Colônia Lily 200ml",
       "image": "product_83.jpeg",
-      "price": 119.9,
+      "price": 129.9,
       "stock": 1,
       "order": 23,
       "active": true,
@@ -915,12 +423,11 @@
       "id": 85,
       "name": "Presente Natura Tododia Flor de Pera e Melissa",
       "image": "product_85.jpeg",
-      "promo_price": 94.9,
-      "price": 126.2,
-      "stock": 2,
+      "category": "Kit Presente",
+      "price": 129.9,
+      "stock": 1,
       "order": 25,
-      "active": true,
-      "category": "Kit Presente"
+      "active": true
     },
     {
       "id": 86,
@@ -939,45 +446,11 @@
       "description": "1 Creme desodorante Hidratante para o Corpo 250ml\nExclusivo\n1 Sabonete em barra 100g Exclusivo\n\n1 Envelope para Presente 🎁",
       "image": "product_87.jpeg",
       "label": "Pronta entrega",
-      "promo_price": 74.9,
-      "price": 86.7,
-      "stock": 2,
-      "order": 26,
-      "active": true,
-      "category": "Kit Presente"
-    },
-    {
-      "id": 88,
-      "name": "Kit Presente O Boticário Cuide-se Bem Deleite",
-      "description": "Contém:\n\nLoção Desodorante Hidratante 200ml\nDesodorante Colônia 60ml\nHidratante para as mãos 45g",
-      "image": "product_88.jpeg",
-      "price": 99.9,
-      "stock": 0,
-      "order": 27,
-      "active": true,
-      "category": "Kit Presente"
-    },
-    {
-      "id": 89,
-      "name": "Kit Cuide-se Bem Deleite Chocolatudo",
-      "description": "Contém – Loção Hidratante 200ml + Body Splash 60 m | +Gloss Labial 5,5 ml Hidratação",
-      "image": "product_89.jpeg",
-      "price": 129.9,
-      "stock": 0,
-      "order": 28,
-      "active": true,
-      "category": "Kit Presente"
-    },
-    {
-      "id": 90,
-      "name": "Mini Kit Presente Nativa Spa Ameixa (3 itens)\nNativa SPA",
-      "description": "Contém 3  hidratantes com a fragrância irresistível de Nativa Spa Ameixa de 75ml cada, cabem na bolsa, mochila e nécessaire",
-      "image": "product_90.jpeg",
-      "price": 97.9,
+      "category": "Kit Presente",
+      "price": 89.9,
       "stock": 1,
-      "order": 29,
-      "active": true,
-      "category": "Kit Presente"
+      "order": 26,
+      "active": true
     },
     {
       "id": 91,
@@ -995,7 +468,7 @@
       "name": "Kit Eudora Frutas Vermelhas: Spray Corporal 75ml + Sabonete em Barra 80g (4 unidades)",
       "image": "product_92.jpeg",
       "price": 69.99,
-      "stock": 4,
+      "stock": 1,
       "order": 31,
       "active": true,
       "category": "Kit Presente"
@@ -1005,42 +478,9 @@
       "name": "Combo Eudora Instance Baunilha Intensa com Body Splash 200ml + Creme Hidratante 400ml",
       "label": "Garanta antes que acabe 🏃‍♀️",
       "image": "product_93.jpeg",
-      "promo_price": 84.9,
-      "price": 135.88,
-      "stock": 0,
-      "order": 31,
-      "active": true,
-      "category": "Kit Presente"
-    },
-    {
-      "id": 94,
-      "name": "Kit Presente Eudora Instance Rosa Absoluta",
-      "description": "Contém:\n\nSpray Perfumado Desodorante 75ml\nCreme Perfumado para as mãos 30g",
-      "image": "product_94.jpeg",
-      "price": 49.99,
+      "promo_price": 123.89,
+      "price": 134.98,
       "stock": 1,
-      "order": 31,
-      "active": true,
-      "category": "Kit Presente"
-    },
-    {
-      "id": 95,
-      "name": "Bombom Moments Recheado ao Leite Display 140g",
-      "description": "A caixa",
-      "image": "product_95.jpeg",
-      "price": 19.99,
-      "stock": 3,
-      "order": 31,
-      "active": true,
-      "category": "Chocolates & Doces"
-    },
-    {
-      "id": 96,
-      "name": "Kit Presente Especial Egeo Dolce (2 itens)",
-      "description": "contém:\n\n01 Egeo Dolce Desodorante Colônia 50ml\n01 Merengue Mousse Creme Hidratante Desodorante Corporal Egeo Dolce 85g",
-      "image": "product_96.jpeg",
-      "price": 154.9,
-      "stock": 0,
       "order": 31,
       "active": true,
       "category": "Kit Presente"
@@ -1054,52 +494,8 @@
       "price": 89.9,
       "stock": 1,
       "order": 31,
-      "active": true,
+      "active": false,
       "category": "Kit Presente"
-    },
-    {
-      "id": 98,
-      "name": "Linda Cesta de Café da Manhã 30cm com 20 itens",
-      "description": "Contém:\n\n* 1 Porta Retrato Especial dia das mães\n* 2 pacotes de Cookies doces com gotas de chocolate 🍪 (Marilan) 10g\n* 2 sachês para preparo de Bebida quente ☕️ ( Capuccino 3 corações ) 20g\n* 2 Torradas Salgadas (Balducco Fermentação Natural) 15g\n* 2 pacotes de biscoito salgado  ( Cream Cracker Renata ) 10g\n* 2 pacotes de biscoito doce Mini Maizena feito com farinha láctea (Marilan ) 10g\n* ⁠1 Manteiga Extra com Sal Vigor em Blister 10g\n* 3 Bombons Lacta Ouro Branco 20g envoltos em formas de rosas\n* 2 Bombons Lacta Sonho de Valsa 20g\n* 2 Amendoins salgados sem casca\n* 1 Chaveiro com Pingente Ursinho de pelúcia na cor Bege\n\nSua mãe vai amar!!\nReserve já a a sua!!!",
-      "image": "product_98.jpeg",
-      "price": 129.9,
-      "stock": 0,
-      "order": 32,
-      "active": true,
-      "category": "Cestas"
-    },
-    {
-      "id": 99,
-      "name": "Cesta de café da manhã 30cm",
-      "description": "Com 18 itens porta retrato",
-      "image": "product_99.jpeg",
-      "price": 129.9,
-      "stock": 0,
-      "order": 33,
-      "active": true,
-      "category": "Cestas"
-    },
-    {
-      "id": 100,
-      "name": "Linda Cesta de Café da Manhã 18 cm com  9 itens",
-      "description": "Contém:\n\n* 1 pacote de Cookie doce com gotas de chocolate 🍪 (Marilan) 10g\n* 1 sachê para preparo de Bebida quente ☕️ ( Capuccino 3 corações ) 20g\n* 1 pacote de biscoito salgado  ( Cream Cracker Renata ) 10g\n* 1 pacote de biscoito doce Mini Maizena feito com farinha láctea (Marilan ) 10g\n* ⁠1 Manteiga Extra com Sal Vigor em Blister 10g\n* 1 Bombom Lacta Ouro Branco 20g envolto em forma de rosas\n* 1 Bombom Lacta Sonho de Valsa 20g\n* 1 Amendom salgado sem casca 24g\n* 1 Chaveiro com Pingente Ursinho de Película na cor Off white\n\nReserve já a sua!!!",
-      "image": "product_100.jpeg",
-      "price": 59.99,
-      "stock": 1,
-      "order": 34,
-      "active": true,
-      "category": "Cestas"
-    },
-    {
-      "id": 101,
-      "name": "Linda Cesta de Café da Manhã 18 cm com  9 itens",
-      "description": "Contém:\n\n* 1 pacote de Cookie doce com gotas de chocolate 🍪 (Marilan) 10g\n* 1 sachê para preparo de Bebida quente ☕️ ( Capuccino 3 corações ) 20g\n* 1 pacote de biscoito salgado  ( Cream Cracker Renata ) 10g\n* 1 pacote de biscoito doce Mini Maizena feito com farinha láctea (Marilan ) 10g\n* ⁠1 Manteiga Extra com Sal Vigor em Blister 10g\n* 1 Bombom Lacta Ouro Branco 20g envolto em forma de rosas\n* 1 Bombom Lacta Sonho de Valsa 20g\n* 1 Amendom salgado sem casca\n* 1 Ursinho de espuma Branco e Lilás\n\nSua mãe vai amar!!\nReserve já a a sua!!!",
-      "image": "product_101.jpeg",
-      "price": 59.9,
-      "stock": 0,
-      "order": 35,
-      "active": true,
-      "category": "Cestas"
     },
     {
       "id": 102,
@@ -1120,7 +516,7 @@
       "price": 49.99,
       "stock": 1,
       "order": 37,
-      "active": true,
+      "active": false,
       "category": "Cestas"
     },
     {
@@ -1145,23 +541,11 @@
       "category": "Cestas"
     },
     {
-      "id": 106,
-      "name": "Linda Cesta de Café da Manhã Especial Dia das Mães",
-      "description": "Contém:\n\n* 1 Pote de Mantimento com tampa (Personalizado Mãe para armazenar açúcar, café, farinha, etc) 2L\n* ⁠1 sachê para preparo de Bebida quente ☕️ ( Capuccino 3 corações ) 20g\n* ⁠1 pacote de biscoito salgado  ( Cream Cracker Renata ) 10g\n* ⁠1 pacote de biscoito doce Mini Maizena feito com farinha láctea (Marilan ) 10g\n* ⁠1 Torrada Salgada ( Bauducco Fermentação Natural) 15g\n* ⁠1 Manteiga Extra com Sal Vigor em Blister 10g\n* ⁠1 Bombom Lacta Ouro Branco 20g\n* ⁠1 Bombom Lacta Sonho de Valsa 20g\n* 1 Amendoim salgado sem casca\n* 1 Chaveiro com Pingente Ursinho de pelúcia na cor Rosa\n\nSua mãe vai amar!!\nReserve já a a sua!!!",
-      "label": "Edição Limitada",
-      "image": "product_106.jpeg",
-      "price": 69.99,
-      "stock": 0,
-      "order": 39,
-      "active": true,
-      "category": "Cestas"
-    },
-    {
       "id": 107,
       "name": "Creme Natura TodoDia Algodão 400ml e Sabonete em barra 90g",
       "image": "product_107.jpeg",
-      "price": 79.99,
-      "stock": 11,
+      "price": 89.99,
+      "stock": 1,
       "order": 39,
       "active": true,
       "category": "Cestas"
@@ -1172,7 +556,7 @@
       "description": "Contém:\n\n* 1Creme Hidratante Desodorante Corporal 75ml\n* ⁠1 caixa de sabonete Sabonete em Barra com 4 unidades de 80g",
       "image": "product_108.jpeg",
       "price": 69.9,
-      "stock": 8,
+      "stock": 1,
       "order": 39,
       "active": true,
       "category": "Kit Presente"
@@ -1181,7 +565,7 @@
       "id": 109,
       "name": "Floratta Blue Desodorante Colônia Feminina 75ml",
       "image": "product_109.jpeg",
-      "price": 164.9,
+      "price": 174.9,
       "stock": 1,
       "order": 40,
       "active": true,
@@ -1191,18 +575,19 @@
       "id": 110,
       "name": "Floratta Rose Bouquet Desodorante Colônia Feminina 75ml",
       "image": "product_110.jpeg",
-      "price": 164.9,
-      "stock": 2,
+      "price": 174.9,
+      "stock": 1,
       "order": 41,
       "active": true,
-      "category": "Perfumes Femininos"
+      "category": "Perfumes Femininos",
+      "promo_price": 139.9
     },
     {
       "id": 111,
       "name": "Floratta Rose Desodorante Colônia Feminina 75ml",
       "image": "product_111.jpeg",
-      "price": 164.9,
-      "stock": 2,
+      "price": 174.9,
+      "stock": 1,
       "order": 42,
       "active": true,
       "category": "Perfumes Femininos"
@@ -1211,7 +596,7 @@
       "id": 112,
       "name": "Floratta Cerejeira Em Flor Desodorante Colônia Feminina 75ml",
       "image": "product_112.jpeg",
-      "price": 164.9,
+      "price": 174.9,
       "stock": 1,
       "order": 43,
       "active": true,
@@ -1221,7 +606,7 @@
       "id": 113,
       "name": "Floratta Simple Love Desodorante Colônia 75ml",
       "image": "product_113.jpeg",
-      "price": 164.9,
+      "price": 174.9,
       "stock": 1,
       "order": 44,
       "active": true,
@@ -1231,8 +616,8 @@
       "id": 114,
       "name": "Coffee Woman Seduction Desodorante Colônia Feminina 100ml",
       "image": "product_114.jpeg",
-      "price": 219.9,
-      "stock": 2,
+      "price": 229.9,
+      "stock": 1,
       "order": 45,
       "active": true,
       "category": "Perfumes Femininos"
@@ -1241,8 +626,8 @@
       "id": 115,
       "name": "Egeo Choc High Desodorante Colônia Feminina 90ml",
       "image": "product_115.jpeg",
-      "price": 159.9,
-      "stock": 7,
+      "price": 164.9,
+      "stock": 4,
       "order": 46,
       "active": true,
       "category": "Perfumes Femininos"
@@ -1252,27 +637,18 @@
       "name": "Accordes Harmonia Desodorante Colônia Feminina 80ml",
       "image": "product_116.jpeg",
       "price": 244.9,
-      "stock": 2,
+      "stock": 1,
       "order": 47,
       "active": true,
-      "category": "Perfumes Femininos"
-    },
-    {
-      "id": 117,
-      "name": "Linda Irresistível Desodorante Colônia Feminina 100ml",
-      "image": "product_117.jpeg",
-      "price": 209.9,
-      "stock": 0,
-      "order": 48,
-      "active": true,
-      "category": "Perfumes Femininos"
+      "category": "Perfumes Femininos",
+      "promo_price": 174.9
     },
     {
       "id": 118,
       "name": "Egeo Dolce Desodorante Colônia Feminina 90ml",
       "image": "product_118.jpeg",
-      "price": 159.9,
-      "stock": 0,
+      "price": 164.9,
+      "stock": 1,
       "order": 49,
       "active": true,
       "category": "Perfumes Femininos"
@@ -1291,7 +667,7 @@
       "id": 120,
       "name": "Eudora Chic Retrô",
       "image": "product_120.jpeg",
-      "price": 119.9,
+      "price": 129.9,
       "stock": 1,
       "order": 51,
       "active": true,
@@ -1301,7 +677,7 @@
       "id": 121,
       "name": "L’eau de Lily Blanche Desodorante Colônia 75ml",
       "image": "product_121.jpeg",
-      "price": 219.9,
+      "price": 229.9,
       "stock": 1,
       "order": 52,
       "active": true,
@@ -1326,7 +702,8 @@
       "stock": 1,
       "order": 54,
       "active": true,
-      "category": "Perfumes Femininos"
+      "category": "Perfumes Femininos",
+      "promo_price": 119.9
     },
     {
       "id": 124,
@@ -1336,13 +713,14 @@
       "stock": 1,
       "order": 55,
       "active": true,
-      "category": "Perfumes Femininos"
+      "category": "Perfumes Femininos",
+      "promo_price": 189.9
     },
     {
       "id": 125,
       "name": "Natura Essencial Exclusivo",
       "image": "product_125.jpeg",
-      "price": 279.9,
+      "price": 289.9,
       "stock": 2,
       "order": 56,
       "active": true,
@@ -1356,17 +734,8 @@
       "stock": 1,
       "order": 57,
       "active": true,
-      "category": "Perfumes Femininos"
-    },
-    {
-      "id": 127,
-      "name": "Perfume Tarot Natura 100ml",
-      "image": "product_127.jpeg",
-      "price": 359.9,
-      "stock": 1,
-      "order": 58,
-      "active": true,
-      "category": "Perfumes Femininos"
+      "category": "Perfumes Femininos",
+      "promo_price": 119.9
     },
     {
       "id": 128,
@@ -1379,23 +748,13 @@
       "category": "Perfumes Femininos"
     },
     {
-      "id": 129,
-      "name": "Body Splash Cuide-Se Bem Deleite 200ml",
-      "image": "product_129.jpeg",
-      "price": 92.9,
-      "stock": 1,
-      "order": 60,
-      "active": true,
-      "category": "Perfumes Femininos"
-    },
-    {
       "id": 130,
       "name": "Desodorante Body Spray Eudora Lyra 100ml",
       "image": "product_130.jpeg",
-      "price": 44.99,
-      "stock": 0,
+      "price": 47.99,
+      "stock": 1,
       "order": 61,
-      "active": false,
+      "active": true,
       "category": "Body Splash"
     },
     {
@@ -1409,20 +768,10 @@
       "category": "Body Splash"
     },
     {
-      "id": 132,
-      "name": "Desodorante Body Spray Egeo Dolce 100ml",
-      "image": "product_132.jpeg",
-      "price": 49.9,
-      "stock": 1,
-      "order": 63,
-      "active": true,
-      "category": "Body Splash"
-    },
-    {
       "id": 133,
       "name": "Body Splash Desodorante Colônia Feminina Cuide-se Bem Beijinho 200ml",
       "image": "product_133.jpeg",
-      "price": 92.9,
+      "price": 94.9,
       "stock": 1,
       "order": 64,
       "active": true,
@@ -1432,7 +781,7 @@
       "id": 134,
       "name": "Coffee Woman Floriental Ambarado Desodorante Colônia 100ml",
       "image": "product_134.jpeg",
-      "price": 219.9,
+      "price": 229.9,
       "stock": 1,
       "order": 65,
       "active": true,
@@ -1452,7 +801,7 @@
       "id": 136,
       "name": "Natura Essencial Oud Feminino 100 ml",
       "image": "product_136.jpeg",
-      "price": 279.9,
+      "price": 289.9,
       "stock": 1,
       "order": 67,
       "active": true,
@@ -1463,21 +812,12 @@
       "name": "O.U.i Scapin 245 Eau de Parfum 30ml",
       "label": "Pronta entrega",
       "image": "product_137.jpeg",
-      "price": 199,
+      "price": 214.0,
       "stock": 1,
       "order": 68,
       "active": true,
-      "category": "Perfumes Femininos"
-    },
-    {
-      "id": 138,
-      "name": "O.U.i Loção Hidratante Desodorante Corporal Scapin 245 400ml",
-      "image": "product_138.jpeg",
-      "price": 119,
-      "stock": 0,
-      "order": 69,
-      "active": true,
-      "category": "Perfumes Femininos"
+      "category": "Perfumes Femininos",
+      "promo_price": 184.0
     },
     {
       "id": 139,
@@ -1493,63 +833,12 @@
       "id": 140,
       "name": "Ekos Frescor Cacau 150 ml",
       "image": "product_140.jpeg",
-      "price": 124.9,
+      "price": 129.9,
       "stock": 1,
       "order": 71,
       "active": true,
-      "category": "Perfumes Femininos"
-    },
-    {
-      "id": 141,
-      "name": "Egeo Spicy Vibe Desodorante Colônia 90m",
-      "image": "product_141.jpeg",
-      "price": 159.9,
-      "stock": 1,
-      "order": 72,
-      "active": true,
-      "category": "Perfumes Masculinos"
-    },
-    {
-      "id": 142,
-      "name": "Club 6 Voyage Desodorante Colônia Masculino 95ml",
-      "image": "product_142.jpeg",
-      "label": "Pronta Entrega",
-      "price": 144.9,
-      "stock": 1,
-      "order": 73,
-      "active": true,
-      "category": "Perfumes Masculinos"
-    },
-    {
-      "id": 143,
-      "name": "Malbec Pure Gold Desodorante Colônia 100ml",
-      "description": "Composição luxuosa somada ao calor do âmbar e à potência das madeiras, entrega uma fragrância que desperta desejo em até 5 segundos por meio da exclusiva tecnologia Goldsense.\n\nIrresistível!!",
-      "image": "product_143.jpeg",
-      "price": 249.9,
-      "stock": 1,
-      "order": 74,
-      "active": true,
-      "category": "Perfumes Masculinos"
-    },
-    {
-      "id": 144,
-      "name": "Uomini Black Desodorante Colônia 100ml",
-      "image": "product_144.jpeg",
-      "price": 199.9,
-      "stock": 1,
-      "order": 75,
-      "active": true,
-      "category": "Perfumes Masculinos"
-    },
-    {
-      "id": 145,
-      "name": "Uomini Spirit Desodorante Colônia 100ml",
-      "image": "product_145.jpeg",
-      "price": 199.9,
-      "stock": 1,
-      "order": 76,
-      "active": true,
-      "category": "Perfumes Masculinos"
+      "category": "Perfumes Femininos",
+      "promo_price": 90.93
     },
     {
       "id": 146,
@@ -1565,33 +854,12 @@
       "id": 147,
       "name": "Boticollection Styletto Desodorante Colônia 100m",
       "image": "product_147.jpeg",
-      "price": 174.9,
-      "stock": 1,
+      "price": 179.9,
+      "stock": 2,
       "order": 78,
       "active": true,
-      "category": "Perfumes Masculinos"
-    },
-    {
-      "id": 148,
-      "name": "Malbec Icon Desodorante Colônia Masculino 100ml",
-      "label": "Pronta Entrega",
-      "image": "product_148.jpeg",
-      "price": 209.9,
-      "stock": 3,
-      "order": 79,
-      "active": true,
-      "category": "Perfumes Masculinos"
-    },
-    {
-      "id": 149,
-      "name": "Boticolecttion Connexion Desodorante Masculino Colônia 100ml",
-      "label": "Pronta Entrega 🚚 📦",
-      "image": "product_149.jpeg",
-      "price": 164.9,
-      "stock": 1,
-      "order": 80,
-      "active": true,
-      "category": "Perfumes Masculinos"
+      "category": "Perfumes Masculinos",
+      "promo_price": 123.9
     },
     {
       "id": 150,
@@ -1606,33 +874,13 @@
       "category": "Perfumes Masculinos"
     },
     {
-      "id": 151,
-      "name": "Pulse Boost Desodorante Colônia 100ml - Masculino  Amadeirado Fresco",
-      "image": "product_151.jpeg",
-      "price": 89.99,
-      "stock": 1,
-      "order": 82,
-      "active": true,
-      "category": "Perfumes Masculinos"
-    },
-    {
-      "id": 152,
-      "name": "Eudora H Refresh Desodorante Colônia 100ml\nFragrância Masculina com fundo Amadeirado de Cedro e Âmbar",
-      "image": "product_152.jpeg",
-      "price": 114.9,
-      "stock": 1,
-      "order": 83,
-      "active": true,
-      "category": "Perfumes Masculinos"
-    },
-    {
       "id": 153,
       "name": "Quasar Classic Desodorante Colônia 100ml",
       "image": "product_153.jpeg",
       "price": 174.99,
       "stock": 1,
       "order": 84,
-      "active": true,
+      "active": false,
       "category": "Perfumes Masculinos"
     },
     {
@@ -1643,18 +891,6 @@
       "price": 124.9,
       "stock": 1,
       "order": 85,
-      "active": true,
-      "category": "Perfumes Masculinos"
-    },
-    {
-      "id": 155,
-      "name": "Kit O Boticário",
-      "description": "Body Spray Egeo Blue Desodorante 100ml com toalha de mão fechado em caixa presenteável",
-      "label": "Seu pai merece esse mimo!",
-      "image": "product_155.jpeg",
-      "price": 69.99,
-      "stock": 1,
-      "order": 86,
       "active": false,
       "category": "Perfumes Masculinos"
     },
@@ -1683,18 +919,6 @@
       "category": "Perfumes Masculinos"
     },
     {
-      "id": 158,
-      "name": "Malbec desodorante Colônia Masculina Clássica",
-      "description": "Você por adquirir também o refil por apenas R$ 139,90!!\nMuito barato!!!",
-      "label": "Imperdível!!!",
-      "image": "product_158.jpeg",
-      "price": 209.9,
-      "stock": 1,
-      "order": 89,
-      "active": true,
-      "category": "Perfumes Masculinos"
-    },
-    {
       "id": 159,
       "name": "Kit Natura Tododia Framboesa Pimenta Vermelha",
       "description": "Creme Iluminador para o corpo 125ml + 2 Sabonetes 90g Perfumado Corpo Beleza Feminina",
@@ -1717,26 +941,14 @@
       "category": "Kit Presente"
     },
     {
-      "id": 161,
-      "name": "Presente Natura Todo dia Macadâmia",
-      "description": "Contém:\n\n* 1 Creme Desodorante Nutritivo para o corpo 80ml\n* ⁠Sabonete em Barra Puro Vegetal 90g\n* ⁠Embalagem de Presente P (Parabéns)",
-      "image": "product_161.jpeg",
-      "price": 39.99,
-      "stock": 0,
-      "order": 92,
-      "active": true,
-      "category": "Kit Presente"
-    },
-    {
       "id": 162,
       "name": "Kit Natura Sève Amêndoas Cereja\nÓleo 200ml + Sabonete em barra Perfumado 90g",
       "image": "product_162.jpeg",
       "price": 139.9,
-      "promo_price": 89.99,
-      "stock": 5,
+      "category": "Kit Presente",
+      "stock": 2,
       "order": 93,
-      "active": true,
-      "category": "Kit Presente"
+      "active": true
     },
     {
       "id": 163,
@@ -1831,58 +1043,12 @@
       "category": "Cestas"
     },
     {
-      "id": 172,
-      "name": "Linda Cesta de Café da Manhã 18 cm com 9 iten",
-      "description": "Contém:\n\n* 1 pacote de Cookie doce com gotas de chocolate 🍪 (Marilan) 10g\n* 1 sachê para preparo de Bebida quente ☕️ ( Capuccino 3 corações ) 20g\n* 1 pacote de biscoito salgado  ( Cream Cracker Renata ) 10g\n* 1 pacote de biscoito doce Mini Maizena feito com farinha láctea (Marilan ) 10g\n* ⁠1 Manteiga Extra com Sal Vigor em Blister 10g\n* 1 Bombom Lacta Ouro Branco 20g envolto em forma de rosas\n* 1 Bombom Lacta Sonho de Valsa 20g\n* 1 Amendom salgado sem casca 24g\n* 1 Chaveiro com Pingente Ursinho de Película na cor Off white",
-      "label": "Reserve já a a sua!!!",
-      "image": "product_172.jpeg",
-      "price": 59.99,
-      "stock": 1,
-      "order": 103,
-      "active": true,
-      "category": "Cestas"
-    },
-    {
-      "id": 173,
-      "name": "Linda Cesta de Café da Manhã 30cm com 20 itens",
-      "description": "Contém:\n\n* 1 Porta Retrato Especial dia das mães\n* 2 pacotes de Cookies doces com gotas de chocolate 🍪 (Marilan) 10g\n* 2 sachês para preparo de Bebida quente ☕️ ( Capuccino 3 corações ) 20g\n* 2 Torradas Salgadas (Balducco Fermentação Natural) 15g\n* 2 pacotes de biscoito salgado  ( Cream Cracker Renata ) 10g\n* 2 pacotes de biscoito doce Mini Maizena feito com farinha láctea (Marilan ) 10g\n* ⁠1 Manteiga Extra com Sal Vigor em Blister 10g\n* 3 Bombons Lacta Ouro Branco 20g envoltos em formas de rosas\n* 2 Bombons Lacta Sonho de Valsa 20g\n* 2 Amendoins salgados sem casca\n* 1 Chaveiro com Pingente Ursinho de pelúcia na cor Bege\n\nSua mãe vai amar!!",
-      "label": "Reserve já a a sua!!!",
-      "image": "product_173.jpeg",
-      "price": 134.99,
-      "stock": 0,
-      "order": 104,
-      "active": true,
-      "category": "Cestas"
-    },
-    {
-      "id": 174,
-      "name": "Linda Cesta de Café da Manhã Especial Dia das Mães",
-      "description": "Contém:\n\n* 1 Pote de Mantimento com tampa (Personalizado Mãe para armazenar açúcar, café, farinha, etc) 2L\n* ⁠1 sachê para preparo de Bebida quente ☕️ ( Capuccino 3 corações ) 20g\n* ⁠1 pacote de biscoito salgado  ( Cream Cracker Renata ) 10g\n* ⁠1 pacote de biscoito doce Mini Maizena feito com farinha láctea\n(Marilan ) 10g\n* ⁠1 Torrada Salgada ( Bauducco Fermentação Natural) 15g\n* ⁠1 Manteiga Extra com Sal Vigor em Blister 10g\n* ⁠1 Bombom Lacta Ouro Branco 20g\n* ⁠1 Bombom Lacta Sonho de Valsa 20g\n* 1 Amendoim salgado sem casca\n* 1 Chaveiro com Pingente Ursinho de pelúcia na cor Rosa\n\nReserve já a a sua!!!",
-      "label": "Sua mãe vai amar!!",
-      "image": "product_174.jpeg",
-      "price": 69.99,
-      "stock": 1,
-      "order": 105,
-      "active": false,
-      "category": "Cestas"
-    },
-    {
       "id": 175,
       "name": "Body Splash Desodorante Colônia Instance Baunilha Intensa 200ml",
       "image": "product_175.jpeg",
-      "price": 69.99,
+      "price": 74.99,
       "stock": 1,
       "order": 106,
-      "active": true,
-      "category": "Body Splash"
-    },
-    {
-      "id": 176,
-      "name": "Body Splash Desodorante Colônia Cuide-se Bem Nuvem 200ml",
-      "image": "product_176.jpeg",
-      "price": 92.9,
-      "stock": 1,
-      "order": 107,
       "active": true,
       "category": "Body Splash"
     },
@@ -1891,8 +1057,8 @@
       "name": "Loção Hidratante Desodorante Corporal Cuide-se Bem Deleite 400ml",
       "label": "Pronta Entrega",
       "image": "product_177.jpeg",
-      "price": 74.9,
-      "stock": 15,
+      "price": 78.9,
+      "stock": 9,
       "order": 108,
       "active": true,
       "category": "Cremes"
@@ -1901,8 +1067,8 @@
       "id": 178,
       "name": "Loção Hidratante Desodorante Corporal Boticário Cuide-se Bem Nuvem 400ml",
       "image": "product_178.jpeg",
-      "price": 74.9,
-      "stock": 3,
+      "price": 78.9,
+      "stock": 1,
       "order": 109,
       "active": true,
       "category": "Cremes"
@@ -1929,16 +1095,6 @@
       "category": "Cremes"
     },
     {
-      "id": 181,
-      "name": "Body Splash Desodorante Colônia Instance Pistacchio 200ml",
-      "image": "product_181.jpeg",
-      "price": 74.99,
-      "stock": 1,
-      "order": 112,
-      "active": true,
-      "category": "Body Splash"
-    },
-    {
       "id": 182,
       "name": "Creme Hidratante Desodorante Corporal Eudora Instance Rosa Absoluta 400ml",
       "image": "product_182.jpeg",
@@ -1946,7 +1102,7 @@
       "promo_price": 48.1,
       "stock": 0,
       "order": 113,
-      "active": true,
+      "active": false,
       "category": "Cremes"
     },
     {
@@ -2028,11 +1184,10 @@
       "name": "Refil Creme Acetinado Hidratante Desodorante Corporal Lily 250g",
       "image": "product_190.jpeg",
       "price": 99.9,
-      "promo_price": 73.9,
-      "stock": 2,
+      "category": "REFIS",
+      "stock": 1,
       "order": 121,
-      "active": true,
-      "category": "REFIS"
+      "active": true
     },
     {
       "id": 191,
@@ -2041,15 +1196,15 @@
       "price": 99.9,
       "stock": 1,
       "order": 122,
-      "active": true,
+      "active": false,
       "category": "REFIS"
     },
     {
       "id": 192,
       "name": "Creme Perfumado Desodorante Nativa SPA Orquídea Lumière 400ml",
       "image": "product_192.jpeg",
-      "price": 86.9,
-      "stock": 2,
+      "price": 89.9,
+      "stock": 1,
       "order": 123,
       "active": true,
       "category": "Cremes"
@@ -2086,21 +1241,6 @@
       "category": "REFIS"
     },
     {
-      "id": 196,
-      "name": "Caixa Comemorativa Feliz Dia das Mães",
-      "description": "Com sabonete Individual Natura Todo Dia",
-      "label": "Reserve já a sua!",
-      "image": "product_196.jpeg",
-      "price": 13.99,
-      "stock": 21,
-      "order": 126,
-      "active": true,
-      "category": [
-        "Sabonetes",
-        "Lembrancinhas"
-      ]
-    },
-    {
       "id": 197,
       "name": "Presente Natura TodoDia Algodão",
       "description": "1 Body Splash Desodorante Colônia 200ml\n1 Creme Desodorante Nutritivo para o Corpo 400ml\n1 Caixa de Sabonete em Barra Puro Vegetal com 5 unidades de 90g cada.",
@@ -2123,18 +1263,6 @@
       "category": "Placas"
     },
     {
-      "id": 199,
-      "name": "Macacão para animais de porte pequeno ",
-      "description": "Adequado para cães e gato\nNovo, na etiqueta\nTamanho XS menor que 3kg",
-      "label": "Na etiqueta",
-      "image": "product_199.jpeg",
-      "price": 27.99,
-      "stock": 0,
-      "order": 129,
-      "active": true,
-      "category": "Pet-shop"
-    },
-    {
       "id": 200,
       "name": "Macacão para animais de porte pequeno ",
       "description": "Tamanho XS menor que 3kg",
@@ -2147,18 +1275,6 @@
       "category": "Pet-shop"
     },
     {
-      "id": 201,
-      "name": "Roupa pelúcia para animais de porte pequeno ",
-      "description": "Tamanho S na cor cinza\nPode ser usado frente e verso, com fixação de guia, adequado para cães e gatos",
-      "label": "Nova",
-      "image": "product_201.jpeg",
-      "price": 39.9,
-      "stock": 0,
-      "order": 131,
-      "active": true,
-      "category": "Pet-shop"
-    },
-    {
       "id": 202,
       "name": "Cesta de Chocolate na Caneca Dia dos Namorados",
       "description": "Dia Dos Namorados Chegando, Surpreenda quem você Ama com uma linda Cesta de Chocolate na Caneca. Contém:\n1 Caneca de Plástico escrito “Te Amo mais que Chocolate”\n1 Kit Kat 41,5g\n1 Bombom Lacta Ouro Branco\n1 Chaveiro de Ursinho",
@@ -2166,7 +1282,7 @@
       "price": 37,
       "stock": 8,
       "order": 132,
-      "active": true,
+      "active": false,
       "category": "Cestas"
     },
     {
@@ -2177,18 +1293,8 @@
       "price": 59.9,
       "stock": 4,
       "order": 133,
-      "active": true,
+      "active": false,
       "category": "Cestas"
-    },
-    {
-      "id": 204,
-      "name": "Presente Avon Musk Marine Body Splash 150ml",
-      "image": "product_204.jpeg",
-      "price": 49.99,
-      "stock": 6,
-      "order": 134,
-      "active": true,
-      "category": "Body Splash"
     },
     {
       "id": 205,
@@ -2207,7 +1313,7 @@
       "image": "product_206.jpeg",
       "price": 70.47,
       "promo_price": 51.9,
-      "stock": 5,
+      "stock": 1,
       "order": 136,
       "active": true,
       "category": "Kit Presente"
@@ -2235,28 +1341,6 @@
       "category": "Body Splash"
     },
     {
-      "id": 209,
-      "name": "Body Splash Natura Luna",
-      "image": "product_209.jpeg",
-      "price": 92.9,
-      "promo_price": 64.9,
-      "stock": 1,
-      "order": 137,
-      "active": true,
-      "category": "Body Splash"
-    },
-    {
-      "id": 210,
-      "name": "Kit Sabonete em barra tododia com 4 caixas",
-      "image": "product_210.jpeg",
-      "price": 139.6,
-      "promo_price": 114.9,
-      "stock": 1,
-      "order": 137,
-      "active": true,
-      "category": "Sabonetes"
-    },
-    {
       "id": 211,
       "name": "Natura Óleo Desodorante Corporal Amêndoas e Canela",
       "image": "product_211.jpeg",
@@ -2272,8 +1356,8 @@
       "name": "Natura Óleo Desodorante Corporal Rosas e Amêndoas",
       "image": "product_212.jpeg",
       "price": 116.9,
-      "promo_price": 69.9,
-      "stock": 1,
+      "promo_price": 89.9,
+      "stock": 8,
       "order": 137,
       "active": true,
       "category": "Óleo Corporal"
@@ -2326,10 +1410,11 @@
       "description": "Creme Hidratante 400ml + Refil 350ml",
       "image": "product_217.jpeg",
       "price": 107.4,
-      "stock": 1,
+      "stock": 11,
       "order": 137,
       "active": true,
-      "category": "Cremes"
+      "category": "Presentes & Kits",
+      "promo_price": 89.99
     },
     {
       "id": 218,
@@ -2357,7 +1442,7 @@
       "name": "Egeo Original Masculino",
       "image": "product_220.jpeg",
       "price": 164.9,
-      "stock": 1,
+      "stock": 7,
       "order": 137,
       "active": true,
       "category": "Perfumes Masculinos"
@@ -2369,7 +1454,7 @@
       "image": "product_221.jpeg",
       "price": 219.9,
       "promo_price": 199.9,
-      "stock": 1,
+      "stock": 3,
       "order": 138,
       "active": true,
       "category": "Perfumes Masculinos"
@@ -2389,7 +1474,7 @@
       "name": "Club 6 Voyage Desodorante Colônia Masculino 95ml",
       "image": "product_223.jpeg",
       "price": 154.9,
-      "stock": 1,
+      "stock": 2,
       "order": 140,
       "active": true,
       "category": "Perfumes Masculinos"
@@ -2419,7 +1504,7 @@
       "name": "Egeo Spicy Vibe Desodorante Colônia 90ml",
       "image": "product_226.jpeg",
       "price": 164.9,
-      "stock": 1,
+      "stock": 4,
       "order": 143,
       "active": true,
       "category": "Perfumes Masculinos"
@@ -2430,7 +1515,7 @@
       "description": "Composição luxuosa somada ao calor do âmbar e à potência das madeiras, entrega uma fragrância que desperta desejo em até 5 segundos por meio da exclusiva tecnologia Goldsense.",
       "image": "product_227.jpeg",
       "price": 259.9,
-      "stock": 1,
+      "stock": 5,
       "order": 144,
       "active": true,
       "category": "Perfumes Masculinos"
@@ -2450,7 +1535,7 @@
       "name": "Quasar Blue Desodorante Colônia Masculina 100ml",
       "image": "product_229.jpeg",
       "price": 189.9,
-      "stock": 1,
+      "stock": 4,
       "order": 146,
       "active": true,
       "category": "Perfumes Masculinos"
@@ -2475,7 +1560,8 @@
       "stock": 1,
       "order": 148,
       "active": true,
-      "category": "Perfumes Masculinos"
+      "category": "Perfumes Masculinos",
+      "label": "PROMOÇÃO"
     },
     {
       "id": 232,
@@ -2548,11 +1634,1330 @@
       "description": "Unissex 100ML Cafe Edition",
       "image": "product_238.jpeg",
       "price": 229.9,
-      "stock": 1,
+      "stock": 3,
       "order": 155,
       "active": true,
       "category": "Perfumes Unisex",
       "label": "Perfume Importado"
+    },
+    {
+      "id": 240,
+      "name": "Boticollection Portinari Absoluto Desodorante Colônia  Masculina100ml",
+      "description": "Portinari Absoluto, clássico da perfumaria masculina, agora em uma nova versão mais intensa e inconfundível.\nCod: B52029",
+      "image": "product_240.png",
+      "price": 219.9,
+      "promo_price": 174.9,
+      "stock": 1,
+      "order": 157,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 241,
+      "name": "Kit Presente Natal Eudora Instance Morango Irresistível",
+      "description": "Este kit contém:\n\n01 Instance Body Splash Desodorante Colônia Morango Irresistível 75ml\n01 Instance Creme Hidratante Desodorante Corporal Morango Irresistível 75ml\n01 Caixa Presenteável Exclusiva",
+      "image": "product_241.png",
+      "price": 61.98,
+      "stock": 3,
+      "order": 158,
+      "active": true,
+      "category": "Presentes & Kits"
+    },
+    {
+      "id": 242,
+      "name": "Kit Presente Natal Cuide-se Bem Deleite (4 itens)",
+      "description": "Este item contém:\n\n01 Body Splash Cuide-Se Bem Deleite 200ml\n01 Hidratante Para as Mãos Cuide-Se Bem Deleite 45g\n01 Loção Hidratante Desodorante Cuide-se Bem Deleite 100ml\n01 Sabonete Líquido Corporal Cuide-se Bem Deleite 50ml",
+      "image": "product_242.png",
+      "price": 184.6,
+      "promo_price": 139.9,
+      "stock": 1,
+      "order": 159,
+      "active": true,
+      "category": "Presentes & Kits"
+    },
+    {
+      "id": 243,
+      "name": "Kit Presente Especial Nativa Spa Ameixa (3 itens)",
+      "description": "Este kit contém:\n\n01 Body Splash Desodorante Colônia Nativa Spa Ameixa 60ml\n01 Loção Hidratante Desodorante Nativa Spa Ameixa 200ml\n01 Creme Hidratante Para as Mãos Nativa Spa Ameixa 30g\n\nCod: B88209",
+      "image": "product_243.png",
+      "price": 132.9,
+      "stock": 1,
+      "order": 160,
+      "active": true,
+      "category": "Kit Presente"
+    },
+    {
+      "id": 244,
+      "name": "Kit Presente Especial Cuide-se Bem Deleite (2 itens)",
+      "description": "Este kit contém:\n\n01 Body Splash Cuide-Se Bem Deleite 60ml\n01 Hidratante Para as Mãos Cuide-Se Bem Deleite 45g\nB86465",
+      "image": "product_244.png",
+      "price": 72.9,
+      "promo_price": 61.9,
+      "stock": 1,
+      "order": 161,
+      "active": true,
+      "category": "Kit Presente"
+    },
+    {
+      "id": 245,
+      "name": "Creme Hidratante Desodorante Corporal Instance Baunilha Intensa 400ml",
+      "description": "O Creme Hidratante Corporal Instance Baunilha Intensa deixa a sua pele macia, hidratada e perfumada o dia todo*\nCod: E86225",
+      "image": "product_245.png",
+      "price": 59.99,
+      "promo_price": 49.99,
+      "stock": 12,
+      "order": 162,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 246,
+      "name": "Refil Creme Hidratante Desodorante Corporal Eudora Instance Baunilha Intensa 350ml",
+      "description": "O Creme Hidratante Corporal Instance Baunilha Intensa deixa a sua pele macia, hidratada e muito perfumada o dia todo*.\nCod: E87779",
+      "image": "product_246.png",
+      "price": 49.99,
+      "promo_price": 39.99,
+      "stock": 11,
+      "order": 163,
+      "active": true,
+      "category": "REFIS"
+    },
+    {
+      "id": 247,
+      "name": "Kit Presente Portinari Masculino",
+      "description": "Este item contém:\n\n01 Desodorante Body Spray Boticollection Portinari 100ml\n01 Shower Gell Boticollection Portinari 200gCod: B90810",
+      "image": "product_247.png",
+      "price": 104.9,
+      "stock": 1,
+      "order": 164,
+      "active": true,
+      "category": "Kit Presente"
+    },
+    {
+      "id": 248,
+      "name": "Floratta Red Desodorante Colônia 75ml",
+      "description": "Floratta Red é a combinação da delicadeza da flor da Maçã de Vermont e a doçura do fruto. Uma fragrância feminina que transmite atitude e romantismo.\nCod: B48303",
+      "image": "product_248.png",
+      "price": 174.9,
+      "stock": 2,
+      "order": 165,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 249,
+      "name": "Floratta Flores Secretas Desodorante Colônia 75ml",
+      "description": "Floratta Flores Secretas é ideal para encher os dias da mulher romântica com uma fragrância mega delicada.\nCod: B48307",
+      "image": "product_249.png",
+      "price": 174.9,
+      "stock": 1,
+      "order": 166,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 250,
+      "name": "Floratta My Blue Desodorante Colônia 75ml",
+      "description": "Fragrância feminina inspirada no clássico Floratta Blue em uma versão ainda mais envolvente e marcante.\nCod: B01004",
+      "image": "product_250.png",
+      "price": 174.9,
+      "promo_price": 139.9,
+      "stock": 1,
+      "order": 167,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 251,
+      "name": "Egeo Melancia Desodorante Colônia 90ml",
+      "description": "Divirta-se sem limites com o comeback icônico com fragrância fresca frutal e cheiro inspirado na melancia.\nCod: B97381",
+      "image": "product_251.png",
+      "price": 164.9,
+      "promo_price": 129.9,
+      "stock": 1,
+      "order": 168,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 252,
+      "name": "Egeo Choc Desodorante Colônia 90ml",
+      "description": "Fantástica como o chocolate, a fragrância feminina é perfeita para quem gosta de fragrâncias doce e divertida.\nCod: B82689",
+      "image": "product_252.png",
+      "price": 164.9,
+      "stock": 1,
+      "order": 169,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 253,
+      "name": "Linda Desodorante Colônia 100ml",
+      "description": "Linda traz uma fragrância floriental frutal ambarada para aquelas que sabem potencializar a própria beleza.\nCod: B74043",
+      "image": "product_253.png",
+      "price": 219.9,
+      "stock": 1,
+      "order": 170,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 254,
+      "name": "Coffee Woman Duo Oriental Amadeirado Desodorante Colônia 100ml",
+      "description": "Um Amadeirado Gourmand que prova que os opostos se atraem: a delicadeza e cremosidade com o amargor do café.\nCod: B49250",
+      "image": "product_254.png",
+      "price": 229.9,
+      "stock": 1,
+      "order": 171,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 255,
+      "name": "Eudora Kissme Kiss Me Rosa Marcante Colônia Desodorante 50ml",
+      "description": "O dulçor da rosa e do algodão doce de framboesa segregado na versão fragrância do seu batom favorito.\nCod: E50267",
+      "image": "product_255.png",
+      "price": 109.99,
+      "stock": 1,
+      "order": 172,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 256,
+      "name": "Eudora Kiss Me Now Desodorante Colônia 50ml",
+      "description": "Uma fragrância feminina sedutora que vai atrair você e todos ao seu redor. Uma verdadeira arma de conquista.\nCod: E50271",
+      "image": "product_256.png",
+      "price": 109.99,
+      "promo_price": 74.9,
+      "stock": 1,
+      "order": 173,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 257,
+      "name": "Velvet Eudora Divine Desodorante Colônia 100ml",
+      "description": "Eudora Velvet Divine Lace apresenta um oriental especiado, feito para mulheres com personalidade sublime.\nCod: E94060",
+      "image": "product_257.png",
+      "price": 129.9,
+      "stock": 1,
+      "order": 174,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 258,
+      "name": "Creme Desodorante Hidratante Corporal Eudora Instance Pink Pitaya 400ml",
+      "description": "Garante 48h de nutrição profunda, perfumação sofisticada e sensação de firmeza para a sua pele, hoje.\nCod: E90984",
+      "image": "product_258.png",
+      "price": 59.99,
+      "promo_price": 44.9,
+      "stock": 1,
+      "order": 175,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 259,
+      "name": "Combo Instance: Creme Hidratante Âmbar Precioso 400ml + Body Splash Âmbar Precioso 200ml + Creme Hidratante Tamara Negra 400ml",
+      "description": "Promove hidratação profunda por 48h com o luxo dos ingredientes árabes, garantindo firmeza, toque aveludado e fragrâncias envolventes para sua pele.\nCod: E202609140646",
+      "image": "product_259.png",
+      "price": 194.97,
+      "stock": 1,
+      "order": 176,
+      "active": true,
+      "category": "Presentes & Kits"
+    },
+    {
+      "id": 260,
+      "name": "Eudora Diva Mirage Desodorante Colônia 100ml",
+      "description": "Uma criação intensa inspirada na perfumaria árabe que entrega alta fixação e deixa um rastro marcante.\nCod: E87532",
+      "image": "product_260.png",
+      "price": 154.9,
+      "promo_price": 124.9,
+      "stock": 1,
+      "order": 177,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 261,
+      "name": "Lily Creme Acetinado Hidratante Desodorante Corporal 250g ( Tradicional)",
+      "description": "Seu hidratante preferido em nova textura e embalagem sofisticada, para envolver sua pele todos os dias.\nCod: B88203",
+      "image": "product_261.png",
+      "price": 149.9,
+      "stock": 4,
+      "order": 178,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 262,
+      "name": "Body Splash Cuide-Se Bem Deleite 200ml",
+      "description": "Com nova embalagem, entrega uma fragrância suave e leve para envolver seus dias com frescor e doçura.\nCod: B94285",
+      "image": "product_262.png",
+      "price": 95.9,
+      "stock": 3,
+      "order": 179,
+      "active": true,
+      "category": "Body Splash & Spray"
+    },
+    {
+      "id": 263,
+      "name": "Sophie Colônia Infantil Feminina Candy 100ml",
+      "description": "Sophie Candy Colônia é uma fragrância infantil Floral Frutal doce e delicada que deixa o dia com cara de festa.\nCod: B51500\nProduto com 25% de desconto. De R$119,90 por R$89,90 em até 4 vezes de R$22,48 sem juros\nR$ 119,90\n-",
+      "image": "product_263.png",
+      "price": 119.9,
+      "promo_price": 89.9,
+      "stock": 2,
+      "order": 180,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 264,
+      "name": "Liz D’essence Desodorante Colônia 100ml",
+      "description": "Celebre a sua trajetória com o Liz D’essence em uma fragrância amadeirada especiada, exclusiva, como você.\nCod: B88895",
+      "image": "product_264.png",
+      "price": 129.9,
+      "stock": 1,
+      "order": 181,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 265,
+      "name": "Eudora Instance Bacio di Latte Pistacchio Creme Hidratante Desodorante Corporal 400ml",
+      "description": "Eudora Instance se inspirou nas texturas e ingredientes dos gelatos italianos da Bacio di Latte para transformar seu cuidado diário.\nCod: E88987",
+      "image": "product_265.png",
+      "price": 59.99,
+      "promo_price": 44.9,
+      "stock": 1,
+      "order": 182,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 266,
+      "name": "Eudora Instance Bacio di Latte Vanilla Caramel Hidratante Corporal 400ML",
+      "image": "product_266.png",
+      "price": 59.99,
+      "stock": 2,
+      "order": 183,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 267,
+      "name": "Caixa Comemorativa Especial Boas Festas 🎅  Com Sabonete Natura Todo Dia Alecrim e Sálvia 90g.",
+      "description": "Frase do Verso: “Feliz Natal muito amor e paz pra você !”",
+      "image": "product_267.jpeg",
+      "price": 13.99,
+      "stock": 2,
+      "order": 184,
+      "active": true,
+      "category": "Sabonetes"
+    },
+    {
+      "id": 268,
+      "name": "Caixa Comemorativa Especial  Feliz Natal🎄Com Sabonete Natura Todo Dia Alecrim e Sálvia 90g.",
+      "description": "Frase do Verso: “Desejo a você paz, amor e muita alegria!”",
+      "image": "product_268.jpeg",
+      "price": 13.99,
+      "stock": 10,
+      "order": 185,
+      "active": true,
+      "category": "Sabonetes"
+    },
+    {
+      "id": 269,
+      "name": "Creme Acetinado Hidratante Desodorante Corporal Lily Cashmere 250g",
+      "description": "O toque acetinado e único de Lily agora em uma versão marcante e envolvente com fragrância Luly Cashmere.\nCod: B85239",
+      "image": "product_269.png",
+      "price": 149.9,
+      "stock": 1,
+      "order": 186,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 270,
+      "name": "Fino Premium Touch Hair Mask 230g  Máscara Capilar Japonesa",
+      "description": "Original",
+      "image": "product_270.jpeg",
+      "price": 129.9,
+      "stock": 2,
+      "order": 187,
+      "active": true,
+      "category": "Cabelos"
+    },
+    {
+      "id": 271,
+      "name": "Karseell Máscara Capilar Colágeno Tratamento Reparador 100ml",
+      "description": "Produto com selo original importado da Italy",
+      "image": "product_271.jpeg",
+      "price": 59.9,
+      "stock": 4,
+      "order": 188,
+      "active": true,
+      "category": "Cabelos"
+    },
+    {
+      "id": 272,
+      "name": "Musk Marine Body Splash 150ml",
+      "image": "product_272.png",
+      "price": 44.9,
+      "stock": 10,
+      "order": 189,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 273,
+      "name": "Refil Loção Desodorante Hidratante Cuide-se Bem Nuvem 350ml",
+      "description": "Com textura leve e cheiro confortável, esta loção corporal mantém a pele hidratada com toque aveludado.\nCod: B49887",
+      "image": "product_273.png",
+      "price": 59.9,
+      "stock": 3,
+      "order": 190,
+      "active": true,
+      "category": "REFIS"
+    },
+    {
+      "id": 274,
+      "name": "Desodorante Roll-on Feminino Natura Tododia Cereja E Avelã 70ml",
+      "description": "Peso líquido: 70 g/ 70ml\nUso recomendado em axilas. Contém álcool.",
+      "image": "product_274.png",
+      "price": 24.9,
+      "stock": 4,
+      "order": 191,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 275,
+      "name": "Desodorante Roll-on Rollon Zero Alumínio Tododia 70ml",
+      "description": "Testado dermatologicamente\nIdade sugerida: adultos\nCruelty free\nVegano\nOcasião: todos os momentos\nZona de aplicação: axilas",
+      "image": "product_275.png",
+      "price": 29.9,
+      "stock": 4,
+      "order": 192,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 276,
+      "name": "Desodorante Roll-On Antitranspirante Natura Homem Clássico 75ml",
+      "description": "Masculino\nTestado dermatologicamente\nCruelty free/ vegano\nPara todos os tipos de pele",
+      "image": "product_276.png",
+      "price": 29.9,
+      "promo_price": 24.9,
+      "stock": 3,
+      "order": 193,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 277,
+      "name": "Paleta De Maquiagem Multifuncional Sophie Toy Story Memórias Felizes 10g",
+      "description": "Paleta de maquiagem acolchoada e desmontável, com cores divertidas que vão do matte ao cintilante.\nCod: B88507",
+      "image": "product_277.png",
+      "price": 149.9,
+      "stock": 1,
+      "order": 194,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 278,
+      "name": "Eudora Instance Spray Perfumado Desodorante Colônia Karité 200ml",
+      "description": "Este Body Splash Perfumado Instance Karité proporciona uma pele desodorizada e com uma fragrância elegante.\nCod: E51084",
+      "image": "product_278.png",
+      "price": 74.99,
+      "promo_price": 44.99,
+      "stock": 1,
+      "order": 195,
+      "active": true,
+      "category": "Body Splash & Spray"
+    },
+    {
+      "id": 279,
+      "name": "Eudora Instance Spray Perfumado Desodorante Colônia Frutas Vermelhas 200ml",
+      "description": "O Body Splash Perfumado Instance Frutas Vermelhas oferece uma pele desodorizada e perfumada surpreendentemente.\nCod: E87767",
+      "image": "product_279.png",
+      "price": 74.99,
+      "promo_price": 62.9,
+      "stock": 1,
+      "order": 196,
+      "active": true,
+      "category": "Body Splash & Spray"
+    },
+    {
+      "id": 280,
+      "name": "Eudora Impression Desodorante Body Spray Masculino 100ml",
+      "description": "Impression Body Spray: Fragrância amadeirada ambarada. Proteção contra odores, frescor e toque marcante.\nCod: E56459",
+      "image": "product_280.png",
+      "price": 47.99,
+      "stock": 1,
+      "order": 197,
+      "active": true,
+      "category": "Perfumes Masculinos"
+    },
+    {
+      "id": 281,
+      "name": "Siage Água Lamelar Resgate Imediato 150ml",
+      "description": "A Água Lamelar Resgate Imediato atua na eliminação das irregularidades do fio causadoras de porosidade.\nCod: E55805",
+      "image": "product_281.png",
+      "price": 72.99,
+      "stock": 1,
+      "order": 198,
+      "active": true,
+      "category": "Cabelos"
+    },
+    {
+      "id": 282,
+      "name": "Eudora Instance Creme Hidratante Desodorante Corporal Tamara Negra 400ml",
+      "description": "Garante 48h de hidratação, devolvendo o viço radiante, a firmeza e maciez profunda com toque aveludado.\nCod: E94815",
+      "image": "product_282.png",
+      "price": 59.99,
+      "stock": 1,
+      "order": 199,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 283,
+      "name": "Eudora Instance Sabonete Líquido Perfumado Tamara Negra 180ml",
+      "description": "A textura em calda limpa suavemente, não resseca e deixa um envolvente rastro floral logo após o banho.\nCod: E94820",
+      "image": "product_283.png",
+      "price": 44.99,
+      "stock": 1,
+      "order": 200,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 284,
+      "name": "Eudora Instance Combo Tamara Negra: Creme Hidratante 400ml + Sabonete Líquido 180ml",
+      "description": "Transforme seu banho em um ritual luxuoso com limpeza suave e hidratação profunda por 48h, garantindo firmeza e viço radiante à pele.\nCod: E202609140846",
+      "image": "product_284.png",
+      "price": 104.98,
+      "stock": 1,
+      "order": 201,
+      "active": true,
+      "category": "Presentes & Kits"
+    },
+    {
+      "id": 285,
+      "name": "Eudora Instance Refil Creme Hidratante Desodorante Corporal Obsessão por Baunilha 350ml",
+      "description": "O Creme Hidratante Corporal Instance Obsessão por Baunilha deixa a sua pele macia, hidratada, e intensamente perfumada.\nCod: E87136",
+      "image": "product_285.png",
+      "price": 49.99,
+      "stock": 1,
+      "order": 202,
+      "active": true,
+      "category": "REFIS"
+    },
+    {
+      "id": 286,
+      "name": "Spray Íntimo Refrescante Cuide-se Bem Cereja Livre Cherry 75ml",
+      "description": "Com prebióticos e calêndula, este spray oferece perfumação e frescor suave que respeita a região íntima.\nCod: B56217",
+      "image": "product_286.png",
+      "price": 47.9,
+      "stock": 1,
+      "order": 203,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 287,
+      "name": "Avon Aquavibe Body Splash Melancia 300ml",
+      "description": "É recarregável: Não.\nCom Spray: Não\nVolume da unidade: 300 mL.\nPerfume vegano e livre de crueldade animal.",
+      "image": "product_287.png",
+      "price": 49.99,
+      "promo_price": 39.99,
+      "stock": 1,
+      "order": 204,
+      "active": true,
+      "category": "Body Splash"
+    },
+    {
+      "id": 288,
+      "name": "Renew Agua Micelar Revitalizante e Purificante 150ml",
+      "image": "product_288.png",
+      "price": 42.9,
+      "promo_price": 34.9,
+      "stock": 2,
+      "order": 205,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 289,
+      "name": "Victoria's Secret Body Splash Pure Seduction 250ml |",
+      "description": "Produto Original",
+      "image": "product_289.png",
+      "price": 159.9,
+      "stock": 1,
+      "order": 206,
+      "active": true,
+      "category": "Body Splash"
+    },
+    {
+      "id": 290,
+      "name": "Body Splash Victoria's Secret - Coconut Passion 250 Ml",
+      "description": "Produto Original",
+      "image": "product_290.png",
+      "price": 159.9,
+      "stock": 1,
+      "order": 207,
+      "active": true,
+      "category": "Body Splash"
+    },
+    {
+      "id": 291,
+      "name": "Body Splash Victoria Secret Love Spell Shimmer - 250ml",
+      "description": "Produto Original\nFórmula com Glitter",
+      "image": "product_291.png",
+      "price": 169.9,
+      "stock": 1,
+      "order": 208,
+      "active": true,
+      "category": "Body Splash"
+    },
+    {
+      "id": 292,
+      "name": "Quem Disse Berenice Nutri Body Care Loção Hidratante Desodorante Corporal 400ml",
+      "description": "Perfeita para nutrir, proteger e hidratar a pele, a loção possui Colágeno, Niacinamida, Amêndoa e Romã.\nCod: Q83621",
+      "image": "product_292.png",
+      "price": 62.9,
+      "stock": 1,
+      "order": 209,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 293,
+      "name": "Batom Berêstick 3 em 1 Marrom Avelã Chandler I Make Jokes Quem Disse Berenice? 4g",
+      "description": "Batom, blush e sombra, tudo em um Berêstick Chandler Bing, na cor avelã e cheiro inspirado no Central Perk!\nCod: Q90517",
+      "image": "product_293.png",
+      "price": 89.9,
+      "stock": 1,
+      "order": 210,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 294,
+      "name": "Quem Disse Berenice Lip Oil Vermelho Cuide-se Bem Morango 3,5ml",
+      "description": "Brilho labial fofíssimo com cheirinho de morango, cor vermelha vibrante e um efeito espelhado e translúcido.\nCod: Q89368",
+      "image": "product_294.png",
+      "price": 54.9,
+      "stock": 2,
+      "order": 211,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 295,
+      "name": "Avon Mascara de Cílios So Long Crush Mascara Waterproof 7ml",
+      "image": "product_295.png",
+      "price": 29.99,
+      "promo_price": 19.99,
+      "stock": 3,
+      "order": 212,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 296,
+      "name": "Loção Corporal Cereja Avon Care 200ml",
+      "image": "product_296.png",
+      "price": 17.99,
+      "stock": 1,
+      "order": 213,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 297,
+      "name": "Loção Desodorante Corporal Macadâmia Avon Care 200ml",
+      "image": "product_297.png",
+      "price": 17.99,
+      "stock": 1,
+      "order": 214,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 298,
+      "name": "Loção Corporal Hidratante Avon Care Frutas Vermelhas 200ml",
+      "image": "product_298.png",
+      "price": 17.99,
+      "stock": 1,
+      "order": 215,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 299,
+      "name": "Óleo de Tratamento Hidratante Nutrição Completa 30ml",
+      "description": "Óleo de Argan & Côco",
+      "image": "product_299.png",
+      "price": 32.99,
+      "stock": 1,
+      "order": 216,
+      "active": true,
+      "category": "Cabelos"
+    },
+    {
+      "id": 300,
+      "name": "Advance Techniques Óleo De Tratamento Restaurador Nutrição Completa 30 ml",
+      "description": "Óleos de Argan & Camélia",
+      "image": "product_300.png",
+      "price": 32.99,
+      "stock": 1,
+      "order": 217,
+      "active": true,
+      "category": "Cabelos"
+    },
+    {
+      "id": 301,
+      "name": "Lapis para Delinear os Olhos Avon Color Trend Preto 1,1g",
+      "image": "product_301.png",
+      "price": 15.99,
+      "stock": 10,
+      "order": 218,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 302,
+      "name": "Máscara para Cílios Volume Perfeito Avon Color Trend",
+      "description": "Waterproof",
+      "image": "product_302.png",
+      "price": 29.99,
+      "stock": 2,
+      "order": 219,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 303,
+      "name": "Máscara para Cílios Super à Prova D'Água SuperShock Volume Max",
+      "image": "product_303.png",
+      "price": 42.99,
+      "stock": 1,
+      "order": 220,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 304,
+      "name": "Luvas de Silicone Macadâmia 75g",
+      "image": "product_304.png",
+      "price": 19.99,
+      "stock": 1,
+      "order": 221,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 305,
+      "name": "Sabonete Líquido Íntimo Avon Care Intimate Hydrating 250ml",
+      "image": "product_305.png",
+      "price": 24.99,
+      "stock": 2,
+      "order": 222,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 306,
+      "name": "Avon Color Trend Hidratante Labial Color Trend FPS 15 Manteiga de Cacau 4,5g",
+      "image": "product_306.png",
+      "price": 17.9,
+      "stock": 1,
+      "order": 223,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 307,
+      "name": "Hidratante Labial Color Trend FPS 15 Morango 4,5 g",
+      "image": "product_307.png",
+      "price": 17.99,
+      "stock": 1,
+      "order": 224,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 308,
+      "name": "Avon Color Trend Delineador Líquido para Olhos  Preto 3ml",
+      "image": "product_308.png",
+      "price": 25.99,
+      "stock": 1,
+      "order": 225,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 309,
+      "name": "Paleta de Sombras para Olhos Candy Vibe 4,2 g",
+      "image": "product_309.png",
+      "price": 54.99,
+      "promo_price": 44.99,
+      "stock": 1,
+      "order": 226,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 310,
+      "name": "Avon Ultra Color Paleta de Sombras para Olhos Bronze 2,8g",
+      "image": "product_310.png",
+      "price": 69.99,
+      "stock": 1,
+      "order": 227,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 311,
+      "name": "Avon Color Trend Creamy D licious Matte Rose Suspiro Batom Liquido - 4ml",
+      "image": "product_311.png",
+      "price": 24.99,
+      "promo_price": 16.99,
+      "stock": 1,
+      "order": 228,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 312,
+      "name": "Avon Color Trend Creamy D licious Matte Cupcake Batom Liquido - 4ml",
+      "image": "product_312.png",
+      "price": 24.99,
+      "promo_price": 16.99,
+      "stock": 1,
+      "order": 229,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 313,
+      "name": "Batom Líquido Matte Glitter Effect Power Stay 16h Cereja Brilhante",
+      "image": "product_313.png",
+      "price": 49.99,
+      "promo_price": 34.99,
+      "stock": 1,
+      "order": 230,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 314,
+      "name": "Alfajor Argentino Las Colonias Negro 65g",
+      "description": "Produto importado",
+      "image": "product_314.png",
+      "price": 8.5,
+      "stock": 36,
+      "order": 231,
+      "active": true,
+      "category": "Doces e Chocolates"
+    },
+    {
+      "id": 315,
+      "name": "Fones de ouvido JBL T110 Pure Bass Sound  Na cor Azul Com microfone",
+      "description": "Produto Original",
+      "image": "product_315.jpeg",
+      "price": 79.9,
+      "stock": 2,
+      "order": 232,
+      "active": true,
+      "category": "Outros"
+    },
+    {
+      "id": 316,
+      "name": "Deo Parfum Feminino Luna Elixir 50ml",
+      "image": "product_316.png",
+      "price": 219.9,
+      "promo_price": 169.9,
+      "stock": 1,
+      "order": 233,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 317,
+      "name": "Fone De Ouvido Audisat X1 Pro Tws Bluetooth In-ear Sem Fio Fone De Ouvido Audisat X1 Pro Tws Bluetooth In-ear Sem Fio Fone De Ouvido Audisat X1 Pro Tws Bluetooth In-ear Sem Fio Fone De Ouvido Audisat X1 Pro Tws Bluetooth In-ear Sem Fio Fone De Ouvido Audisat X1 Pro Tws Bluetooth In-ear Sem Fio 3 Fone De Ouvido Audisat X1 Pro Tws Bluetooth In-ear Sem Fio Novo  |  1 vendido Fone De Ouvido Audisat X1 Pro Tws Bluetooth In-ear Sem Fio",
+      "description": "É sem fio: Sim\nCom luz LED: Sim\nCom microfone: Sim",
+      "image": "product_317.png",
+      "price": 79.9,
+      "stock": 2,
+      "order": 234,
+      "active": true,
+      "category": "Outros"
+    },
+    {
+      "id": 318,
+      "name": "Desodorante Antitranspirante Roll-On Far Away 48 ml",
+      "image": "product_318.png",
+      "price": 11.49,
+      "promo_price": 9.49,
+      "stock": 2,
+      "order": 235,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 319,
+      "name": "Desodorante em Creme Antitranspirante 48h Far Away",
+      "image": "product_319.png",
+      "price": 11.49,
+      "stock": 5,
+      "order": 236,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 320,
+      "name": "Sabonete Natura Todo Dia - Framboesa E Pimenta Vermelha 2un",
+      "description": "Caixa com 2 unidades de 90g",
+      "image": "product_320.png",
+      "price": 20.9,
+      "stock": 8,
+      "order": 237,
+      "active": true,
+      "category": "Sabonetes"
+    },
+    {
+      "id": 321,
+      "name": "Máscara Regeneradora Natura Lumina para Reconstrução de Danos Extremos 50ml",
+      "image": "product_321.png",
+      "price": 33.9,
+      "stock": 1,
+      "order": 238,
+      "active": true,
+      "category": "Cabelos"
+    },
+    {
+      "id": 322,
+      "name": "Body Splash Framboesa e Pimenta Vermelha Tododia 200 ml",
+      "image": "product_322.png",
+      "price": 96.9,
+      "promo_price": 59.99,
+      "stock": 5,
+      "order": 239,
+      "active": true,
+      "category": "Body Splash & Spray"
+    },
+    {
+      "id": 323,
+      "name": "Creme Corporal Iluminador Natura Tododia Framboesa e Pimenta Vermelha 125ml",
+      "image": "product_323.png",
+      "price": 36.9,
+      "stock": 9,
+      "order": 240,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 324,
+      "name": "Kit Natura Tododia Framboesa e Pimenta Vermelha Creme Hidratante Iluminador 125ml + 2 Sabonetes 90g",
+      "image": "product_324.png",
+      "price": 49.99,
+      "stock": 5,
+      "order": 241,
+      "active": true,
+      "category": "Kit Presente"
+    },
+    {
+      "id": 325,
+      "name": "Kit Natura Tododia Body Splash 200ml C/ Creme Iluminador Corporal125ml Framboesa E Pimenta Vermelha",
+      "image": "product_325.png",
+      "price": 89.99,
+      "stock": 5,
+      "order": 242,
+      "active": true,
+      "category": "Kit Presente"
+    },
+    {
+      "id": 326,
+      "name": "Perfume Assala Fareed Intense - Eau De Parfum 100ml",
+      "description": "Eau de Parfum Árabe Original - Perfume vendido principalmente para o público masculino, porém classificado como compartilhável/ unissex",
+      "image": "product_326.jpeg",
+      "price": 239.0,
+      "stock": 1,
+      "order": 243,
+      "active": true,
+      "category": "Perfumes Unisex"
+    },
+    {
+      "id": 327,
+      "name": "Desodorante Roll-on On Duty Women Max Protection 48ml",
+      "description": "Roll-on Feminino",
+      "image": "product_327.png",
+      "price": 11.49,
+      "promo_price": 7.99,
+      "stock": 2,
+      "order": 244,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 328,
+      "name": "Desodorante Roll-on Redutor de Pelos On Duty 48ml",
+      "description": "Feminino",
+      "image": "product_328.png",
+      "price": 11.49,
+      "promo_price": 7.99,
+      "stock": 2,
+      "order": 245,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 329,
+      "name": "Desodorante Roll-on Antitranspirante On Duty Women Invisible 48ml",
+      "description": "Feminino",
+      "image": "product_329.png",
+      "price": 11.49,
+      "promo_price": 7.99,
+      "stock": 9,
+      "order": 246,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 330,
+      "name": "Desodorante Antitranspirante Roll-On Avon Care Clareador 48ml",
+      "description": "Feminino",
+      "image": "product_330.png",
+      "price": 11.49,
+      "promo_price": 7.99,
+      "stock": 10,
+      "order": 247,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 331,
+      "name": "Desodorante Roll-on Antitranspirante On Duty Women Active 48ml",
+      "description": "Feminino",
+      "image": "product_331.png",
+      "price": 11.49,
+      "promo_price": 7.99,
+      "stock": 2,
+      "order": 248,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 332,
+      "name": "Desodorante Roll-on Antitranspirante On Duty Women Powder 48ml",
+      "description": "Feminino",
+      "image": "product_332.png",
+      "price": 11.49,
+      "promo_price": 7.99,
+      "stock": 3,
+      "order": 249,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 333,
+      "name": "Protetor Solar Rosto e Corpo FPS 50 Avon Care Sun+ 120g",
+      "image": "product_333.png",
+      "price": 51.9,
+      "promo_price": 36.99,
+      "stock": 4,
+      "order": 250,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 334,
+      "name": "Protetor Solar FPS 70 Avon Care Sun+ 120g",
+      "image": "product_334.png",
+      "price": 72.9,
+      "promo_price": 51.99,
+      "stock": 2,
+      "order": 251,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 335,
+      "name": "Eudora Instance Body Splash Desodorante Colônia Morango Irresistível 200ml",
+      "image": "product_335.png",
+      "price": 74.99,
+      "stock": 1,
+      "order": 252,
+      "active": true,
+      "category": "Body Splash"
+    },
+    {
+      "id": 336,
+      "name": "Máscara para cílios Eudora Soul Turbo",
+      "image": "product_336.png",
+      "price": 54.99,
+      "stock": 1,
+      "order": 253,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 337,
+      "name": "Eudora Soul Batom Líquido Vermelho Turbinado Semi Mate Turbo SOUL 5m",
+      "image": "product_337.png",
+      "price": 39.99,
+      "stock": 2,
+      "order": 254,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 338,
+      "name": "Eudora Niina Secrets  Primer Hidra Glow 16ml",
+      "image": "product_338.png",
+      "price": 82.99,
+      "stock": 1,
+      "order": 255,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 339,
+      "name": "Kit Sabonetes Sortidos Cuide-se Bem Nuvem de Alegria 4x80g",
+      "image": "product_339.png",
+      "price": 38.9,
+      "stock": 2,
+      "order": 256,
+      "active": true,
+      "category": "Sabonetes"
+    },
+    {
+      "id": 340,
+      "name": "Loção Corporal Iluminadora Cuide-se Bem Nuvem de Alegria 150ml",
+      "image": "product_340.png",
+      "price": 49.99,
+      "stock": 2,
+      "order": 257,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 341,
+      "name": "Loção Desodorante Hidratante Cuide-se Bem Boa Noite 400ml",
+      "image": "product_341.png",
+      "price": 78.9,
+      "stock": 1,
+      "order": 258,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 342,
+      "name": "Refil Loção Hidratante Desodorante Corporal Cuide-se Bem Boa Noite 350ml",
+      "image": "product_342.png",
+      "price": 59.9,
+      "stock": 1,
+      "order": 259,
+      "active": true,
+      "category": "REFIS"
+    },
+    {
+      "id": 343,
+      "name": "Sabonete Líquido Íntimo Avon Care Intimate Gentle 125ml",
+      "image": "product_343.png",
+      "price": 17.99,
+      "stock": 1,
+      "order": 260,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 344,
+      "name": "Sabonete Líquido Íntimo Avon Care Intimate Active 250ml",
+      "image": "product_344.png",
+      "price": 24.99,
+      "stock": 1,
+      "order": 261,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 345,
+      "name": "kit Nuvem de Alegria com Loção Desodorante Iluminadora 150ml  + caixa de Sabonetessortidos com 4 unidades de 80g",
+      "image": "product_345.png",
+      "price": 89.9,
+      "stock": 2,
+      "order": 262,
+      "active": true,
+      "category": "Kit Presente"
+    },
+    {
+      "id": 346,
+      "name": "Creme para as Mãos Luva de Silicone Avon Care 75g",
+      "image": "product_346.png",
+      "price": 19.99,
+      "promo_price": 15.99,
+      "stock": 2,
+      "order": 263,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 347,
+      "name": "Renew Protetor Solar Tripla Proteção FPS 50 com Ácido Hialurônico 40g",
+      "image": "product_347.png",
+      "price": 54.9,
+      "stock": 2,
+      "order": 264,
+      "active": true,
+      "category": "Cuidados Pessoais",
+      "description": "Loção Facial Matte sem cor"
+    },
+    {
+      "id": 348,
+      "name": "Renew Solar Tripla Proteção Fps 50 com Cor Média Clara 40g",
+      "image": "product_348.png",
+      "price": 59.99,
+      "promo_price": 49.9,
+      "stock": 1,
+      "order": 265,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 349,
+      "name": "Renew Solar Tripla Proteção Fps 50 com Cor Clara 40g",
+      "image": "product_349.png",
+      "price": 59.9,
+      "promo_price": 49.9,
+      "stock": 1,
+      "order": 266,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 350,
+      "name": "Renew Protetor Solar Tripla Ação FPS 70 com Protinol 40g",
+      "image": "product_350.png",
+      "price": 64.9,
+      "promo_price": 54.9,
+      "stock": 1,
+      "order": 267,
+      "active": true,
+      "category": "Cuidados Pessoais"
+    },
+    {
+      "id": 351,
+      "name": "Desodorante Colônia Infantil Candy Land Pipoca Doce 25ml - Jequiti",
+      "description": "Infantil",
+      "image": "product_351.png",
+      "price": 27.9,
+      "stock": 2,
+      "order": 268,
+      "active": true,
+      "category": "Perfumes Femininos"
+    },
+    {
+      "id": 352,
+      "name": "Hidratante Luvas De Silicone Para as Mãos 120g",
+      "image": "product_352.png",
+      "price": 24.99,
+      "stock": 1,
+      "order": 269,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 353,
+      "name": "Gel Glitter Faces Natura Facial / Corporal Área Dos Olhos 80g",
+      "description": "O Gel Glitter Natura Faces é perfeito para você brilhar ainda mais! Com um brilho intenso e uma hidratação refrescante, ele é rapidamente absorvido pela pele e fácil de espalhar. Você pode usá-lo sem preocupações, pois o glitter é livre de plástico e não mancha as roupas após a lavagem. Este produto é ideal para uso facial, corporal e na área dos olhos, proporcionando um visual radiante e glamouroso. Com um volume de 80 mL e peso de 80 g, o Gel Glitter Natura Faces é um item novo da linha Faces da marca Natura. Ele possui o número de documento de Notificação/Comunicação prévia na Anvisa: 25351 e a licença do CONAMA: 2021-97, garantindo sua qualidade e segurança.",
+      "image": "product_353.png",
+      "price": 39.99,
+      "stock": 1,
+      "order": 270,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 354,
+      "name": "Intense Máscara Para Cílios Preta Pop! 10g",
+      "image": "product_354.png",
+      "price": 34.9,
+      "stock": 1,
+      "order": 271,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 355,
+      "name": "Intense Batom Cremoso Vermelho 340 3,8g",
+      "image": "product_355.png",
+      "price": 36.9,
+      "stock": 1,
+      "order": 272,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 356,
+      "name": "Intense Batom Cremoso Vermelho By Amor 3,8g",
+      "description": "Com uma cor vermelha intensa e apaixonante, textura cremosa e cheirinho de paçoca, este batom vai te conquistar.",
+      "image": "product_356.png",
+      "price": 34.9,
+      "stock": 1,
+      "order": 273,
+      "active": true,
+      "category": "Maquiagem"
+    },
+    {
+      "id": 357,
+      "name": "Presente Natura Kaiak Urbe com Body Splash masculino 200ml + Gel pós Barba",
+      "image": "product_357.png",
+      "price": 149.9,
+      "stock": 1,
+      "order": 274,
+      "active": true,
+      "category": "Kit Presente"
+    },
+    {
+      "id": 358,
+      "name": "Body Spray Natura Homem Identidad 200ml",
+      "description": "Para Corpo e Cabelo",
+      "image": "product_358.png",
+      "price": 99.9,
+      "stock": 1,
+      "order": 275,
+      "active": true,
+      "category": "Body Splash & Spray"
+    },
+    {
+      "id": 359,
+      "name": "Desodorante Hidratante Corporal Natura Homem 300ml",
+      "description": "Masculino",
+      "image": "product_359.png",
+      "price": 84.9,
+      "stock": 1,
+      "order": 276,
+      "active": true,
+      "category": "Cremes"
+    },
+    {
+      "id": 360,
+      "name": "Deo Colônia Masculino Natura Hoje 100 ml",
+      "image": "product_360.png",
+      "price": 168.9,
+      "stock": 1,
+      "order": 277,
+      "active": true,
+      "category": "Perfumes Masculinos"
     }
   ]
 }
