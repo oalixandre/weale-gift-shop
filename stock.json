@@ -886,14 +886,14 @@
       "stock": 10,
       "order": 90,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 162,
       "name": "Kit Natura Sève Amêndoas Cereja\nÓleo 200ml + Sabonete em barra Perfumado 90g",
       "image": "product_162.jpeg",
       "price": 139.9,
-      "category": "Kit Presente",
+      "category": "Presentes & Kits",
       "stock": 2,
       "order": 93,
       "active": true
@@ -2467,7 +2467,7 @@
       "stock": 5,
       "order": 242,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 326,
@@ -2810,7 +2810,7 @@
       "stock": 1,
       "order": 274,
       "active": true,
-      "category": "Kit Presente"
+      "category": "Presentes & Kits"
     },
     {
       "id": 358,
