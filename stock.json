@@ -1827,7 +1827,7 @@
       "description": "Frase do Verso: “Feliz Natal muito amor e paz pra você !”",
       "image": "product_267.jpeg",
       "price": 13.99,
-      "stock": 2,
+      "stock": 1,
       "order": 184,
       "active": true,
       "category": "Sabonetes"
@@ -2920,6 +2920,38 @@
       "order": 285,
       "active": true,
       "category": "Sabonetes"
+    },
+    {
+      "id": 369,
+      "name": "Kit Deleite com Loção Desodorante Hidratante Corporal Cuide-se Bem 400ml + Body Splash 200ml",
+      "description": "Entrega uma fragrância suave e leve para envolver seus dias com frescor e doçura.\n\nNa caixa presenteável",
+      "image": "product_369.png",
+      "price": 184.8,
+      "stock": 3,
+      "order": 286,
+      "active": true,
+      "category": "Presentes & Kits"
+    },
+    {
+      "id": 370,
+      "name": "Kit Natura Todo dia Feliz Natal com Creme Cereja e Avelã 400ml + Sabonete macadâmia 90g",
+      "image": "product_370.png",
+      "price": 109.99,
+      "stock": 1,
+      "order": 287,
+      "active": true,
+      "category": "Presentes & Kits"
+    },
+    {
+      "id": 371,
+      "name": "Kit Natura Todo dia Feliz Natal  Creme Cereja e Avelã 400ml + Sabonete macadâmia 90g  Apenas R$ 109,99",
+      "description": "Creme Cereja e Avelã 400ml + Sabonete macadâmia 90g",
+      "image": "product_371.png",
+      "price": 109.99,
+      "stock": 4,
+      "order": 288,
+      "active": true,
+      "category": "Presentes & Kits"
     }
   ]
 }
