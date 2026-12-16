@@ -1550,18 +1550,6 @@
       "category": "Presentes & Kits"
     },
     {
-      "id": 242,
-      "name": "Kit Presente Natal Cuide-se Bem Deleite (4 itens)",
-      "description": "Este item contém:\n\n01 Body Splash Cuide-Se Bem Deleite 200ml\n01 Hidratante Para as Mãos Cuide-Se Bem Deleite 45g\n01 Loção Hidratante Desodorante Cuide-se Bem Deleite 100ml\n01 Sabonete Líquido Corporal Cuide-se Bem Deleite 50ml",
-      "image": "product_242.png",
-      "price": 184.6,
-      "promo_price": 139.9,
-      "stock": 1,
-      "order": 159,
-      "active": true,
-      "category": "Presentes & Kits"
-    },
-    {
       "id": 243,
       "name": "Kit Presente Especial Nativa Spa Ameixa (3 itens)",
       "description": "Este kit contém:\n\n01 Body Splash Desodorante Colônia Nativa Spa Ameixa 60ml\n01 Loção Hidratante Desodorante Nativa Spa Ameixa 200ml\n01 Creme Hidratante Para as Mãos Nativa Spa Ameixa 30g\n\nCod: B88209",
@@ -1578,11 +1566,10 @@
       "description": "Este kit contém:\n\n01 Body Splash Cuide-Se Bem Deleite 60ml\n01 Hidratante Para as Mãos Cuide-Se Bem Deleite 45g\nB86465",
       "image": "product_244.png",
       "price": 72.9,
-      "promo_price": 61.9,
+      "category": "Presentes & Kits",
       "stock": 1,
       "order": 161,
-      "active": true,
-      "category": "Presentes & Kits"
+      "active": true
     },
     {
       "id": 245,
