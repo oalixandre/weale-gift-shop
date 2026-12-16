@@ -422,7 +422,7 @@
     {
       "id": 85,
       "name": "Presente Natura Tododia Flor de Pera e Melissa",
-      "image": "product_85.jpeg",
+      "image": "product_85.png",
       "category": "Kit Presente",
       "price": 129.9,
       "stock": 1,
@@ -444,7 +444,7 @@
       "id": 87,
       "name": "Presente Natura Ekos Tukumã",
       "description": "1 Creme desodorante Hidratante para o Corpo 250ml\nExclusivo\n1 Sabonete em barra 100g Exclusivo\n\n1 Envelope para Presente 🎁",
-      "image": "product_87.jpeg",
+      "image": "product_87.png",
       "label": "Pronta entrega",
       "category": "Kit Presente",
       "price": 89.9,
@@ -2744,7 +2744,7 @@
       "name": "Loção Corporal Iluminadora Cuide-se Bem Nuvem de Alegria 150ml",
       "image": "product_340.png",
       "price": 49.99,
-      "stock": 2,
+      "stock": 4,
       "order": 257,
       "active": true,
       "category": "Cremes"
