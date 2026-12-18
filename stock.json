@@ -1732,17 +1732,6 @@
       "category": "Perfumes Femininos"
     },
     {
-      "id": 259,
-      "name": "Combo Instance: Creme Hidratante Âmbar Precioso 400ml + Body Splash Âmbar Precioso 200ml + Creme Hidratante Tamara Negra 400ml",
-      "description": "Promove hidratação profunda por 48h com o luxo dos ingredientes árabes, garantindo firmeza, toque aveludado e fragrâncias envolventes para sua pele.\nCod: E202609140646",
-      "image": "product_259.png",
-      "price": 194.97,
-      "stock": 1,
-      "order": 176,
-      "active": true,
-      "category": "Presentes & Kits"
-    },
-    {
       "id": 260,
       "name": "Eudora Diva Mirage Desodorante Colônia 100ml",
       "description": "Uma criação intensa inspirada na perfumaria árabe que entrega alta fixação e deixa um rastro marcante.\nCod: E87532",
@@ -1989,17 +1978,6 @@
       "category": "Cabelos"
     },
     {
-      "id": 282,
-      "name": "Eudora Instance Creme Hidratante Desodorante Corporal Tamara Negra 400ml",
-      "description": "Garante 48h de hidratação, devolvendo o viço radiante, a firmeza e maciez profunda com toque aveludado.\nCod: E94815",
-      "image": "product_282.png",
-      "price": 59.99,
-      "stock": 1,
-      "order": 199,
-      "active": true,
-      "category": "Cremes"
-    },
-    {
       "id": 283,
       "name": "Eudora Instance Sabonete Líquido Perfumado Tamara Negra 180ml",
       "description": "A textura em calda limpa suavemente, não resseca e deixa um envolvente rastro floral logo após o banho.\nCod: E94820",
@@ -2009,17 +1987,6 @@
       "order": 200,
       "active": true,
       "category": "Cuidados Pessoais"
-    },
-    {
-      "id": 284,
-      "name": "Eudora Instance Combo Tamara Negra: Creme Hidratante 400ml + Sabonete Líquido 180ml",
-      "description": "Transforme seu banho em um ritual luxuoso com limpeza suave e hidratação profunda por 48h, garantindo firmeza e viço radiante à pele.\nCod: E202609140846",
-      "image": "product_284.png",
-      "price": 104.98,
-      "stock": 1,
-      "order": 201,
-      "active": true,
-      "category": "Presentes & Kits"
     },
     {
       "id": 285,
