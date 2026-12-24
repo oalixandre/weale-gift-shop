@@ -879,17 +879,6 @@
       "category": "Perfumes Masculinos"
     },
     {
-      "id": 159,
-      "name": "Kit Natura Tododia Framboesa Pimenta Vermelha",
-      "description": "Creme Iluminador para o corpo 125ml + 2 Sabonetes 90g Perfumado Corpo Beleza Feminina",
-      "image": "product_159.jpeg",
-      "price": 54.99,
-      "stock": 10,
-      "order": 90,
-      "active": true,
-      "category": "Presentes & Kits"
-    },
-    {
       "id": 162,
       "name": "Kit Natura Sève Amêndoas Cereja\nÓleo 200ml + Sabonete em barra Perfumado 90g",
       "image": "product_162.jpeg",
@@ -1178,18 +1167,6 @@
       "order": 126,
       "active": true,
       "category": "REFIS"
-    },
-    {
-      "id": 197,
-      "name": "Presente Natura TodoDia Algodão",
-      "description": "1 Body Splash Desodorante Colônia 200ml\n1 Creme Desodorante Nutritivo para o Corpo 400ml\n1 Caixa de Sabonete em Barra Puro Vegetal com 5 unidades de 90g cada.",
-      "image": "product_197.jpeg",
-      "price": 207.7,
-      "promo_price": 139.9,
-      "stock": 4,
-      "order": 127,
-      "active": false,
-      "category": "Kit Presente"
     },
     {
       "id": 198,
@@ -1520,7 +1497,7 @@
       "description": "Unissex 100ML Cafe Edition",
       "image": "product_238.jpeg",
       "price": 229.9,
-      "stock": 3,
+      "stock": 2,
       "order": 155,
       "active": true,
       "category": "Perfumes Unisex",
@@ -1559,17 +1536,6 @@
       "order": 160,
       "active": true,
       "category": "Presentes & Kits"
-    },
-    {
-      "id": 244,
-      "name": "Kit Presente Especial Cuide-se Bem Deleite (2 itens)",
-      "description": "Este kit contém:\n\n01 Body Splash Cuide-Se Bem Deleite 60ml\n01 Hidratante Para as Mãos Cuide-Se Bem Deleite 45g\nB86465",
-      "image": "product_244.png",
-      "price": 72.9,
-      "category": "Presentes & Kits",
-      "stock": 1,
-      "order": 161,
-      "active": true
     },
     {
       "id": 245,
@@ -2570,21 +2536,11 @@
       "category": "Maquiagem"
     },
     {
-      "id": 339,
-      "name": "Kit Sabonetes Sortidos Cuide-se Bem Nuvem de Alegria 4x80g",
-      "image": "product_339.png",
-      "price": 38.9,
-      "stock": 2,
-      "order": 256,
-      "active": true,
-      "category": "Sabonetes"
-    },
-    {
       "id": 340,
       "name": "Loção Corporal Iluminadora Cuide-se Bem Nuvem de Alegria 150ml",
       "image": "product_340.png",
       "price": 49.99,
-      "stock": 4,
+      "stock": 2,
       "order": 257,
       "active": true,
       "category": "Cremes"
@@ -2628,16 +2584,6 @@
       "order": 261,
       "active": true,
       "category": "Cuidados Pessoais"
-    },
-    {
-      "id": 345,
-      "name": "kit Nuvem de Alegria com Loção Desodorante Iluminadora 150ml  + caixa de Sabonetessortidos com 4 unidades de 80g",
-      "image": "product_345.png",
-      "price": 89.9,
-      "stock": 2,
-      "order": 262,
-      "active": true,
-      "category": "Presentes & Kits"
     },
     {
       "id": 346,
